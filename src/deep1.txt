@@ -1,0 +1,729 @@
+#1
+i: Greetings matter more in Kenya than in most places. Asking for anything before greeting feels cold, and a greeting well done opens every door. You already know "Habari?" and "Nzuri". Today you stretch them to fit any time of day and any person.
+e: Habari ya leo? = How are you today?
+e: Habari ya kazi? = How's work?
+e: Habari ya familia? = How's the family?
+e: Nzuri sana, asante. = Very good, thank you.
+e: Karibu tena. = Come again.
+z: Answer the first greeting before you ask your own. People often trade three or four in a row: how are you, how's home, how's work. That isn't small talk to skip. It's the point.
+c: You pass three different people on the way out.
+- me: Shikamoo, Kamau. = Respectful greetings, Kamau.
+- Kamau: Shikamoo? Hapana! Mimi si mzee! = Shikamoo? No! I'm not old!
+- me: Haha! Samahani. Sasa, Kamau? = Haha! Sorry. What's up, Kamau?
+- Kamau: Poa! Habari ya leo? = I'm good! How are you today?
+- me: Nzuri sana. Na wewe? = Very good. And you?
+- Kamau: Salama. Tutaonana! = I'm well. See you!
+- Wanjiku: Habari ya jioni? = Good evening.
+- me: Nzuri, asante. Habari ya familia? = Good, thank you. How's the family?
+- Wanjiku: Nzuri sana. Karibu nyumbani! = Very good. Welcome to our home!
+- me: Asante sana. Kwaheri! = Thank you very much. Goodbye!
+? Why does Kamau laugh about "Shikamoo"? | It's for older people | It's a goodbye | It's rude
+? What time of day do you meet Wanjiku? | Evening | Morning | Midday
+? What do you ask Wanjiku about? | Her family | Her work | Her house
+y: Sasa? = What's up? > Poa! Na wewe? = I'm good! And you?
+y: Habari ya leo? = How are you today? > Nzuri sana, asante. Habari yako? = Very good, thank you. How are you?
+
+#2
+i: Now you can say hello, let's say who you are. Everything here follows the "who + now + do" idea: the first letters say who. Learn your own answers first, because you'll use them daily. Swap Alex, Ulaya and Nairobi for your own name, home and town.
+e: Anaitwa Achieng. = Her name is Achieng.
+e: Anatoka Mombasa. = He or she is from Mombasa.
+e: Unaongea Kiswahili? = Do you speak Swahili?
+e: Tunakaa hapa. = We live here.
+e: Mimi ni jirani yako mpya. = I'm your new neighbour.
+z: Say "ninaitwa Alex" or "mimi ni Alex", but not "jina langu ni Alex" every time. That's correct too, just more formal, like "my name is".
+c: Wanjiku introduces you to her son at the door.
+- Wanjiku: Brian, huyu ni jirani mpya. = Brian, this is the new neighbour.
+- Brian: Karibu! Unaitwa nani? = Welcome! What's your name?
+- me: Ninaitwa Alex. Na wewe? = My name is Alex. And you?
+- Brian: Ninaitwa Brian. Unatoka wapi? = My name is Brian. Where are you from?
+- me: Ninatoka Ulaya, lakini sasa ninakaa hapa. = I'm from Europe, but now I live here.
+- Brian: Unaongea Kiswahili vizuri! = You speak Swahili well!
+- me: Hapana! Kidogo tu. Ninajifunza. = No! Only a little. I'm learning.
+- Wanjiku: Karibu chai, Alex. = Come and have some tea, Alex.
+- me: Asante sana. Nimefurahi kukutana nawe, Brian. = Thank you very much. Nice to meet you, Brian.
+? Who is Brian? | Wanjiku's son | Wanjiku's husband | A teacher
+? How well do you say you speak Swahili? | Only a little | Very well | Not at all
+? What does Wanjiku offer? | Tea | Food | A book
+y: Unaitwa nani? = What's your name? > Ninaitwa Alex. = My name is Alex.
+y: Unatoka wapi? = Where are you from? > Ninatoka Ulaya. = I'm from Europe.
+y: Unaongea Kiswahili? = Do you speak Swahili? > Ndiyo, kidogo. Ninajifunza. = Yes, a little. I'm learning.
+
+#3
+i: You will get lost in conversations, every day, for months. That's normal, and it's fine, as long as you can say so in Swahili. These lines keep the conversation in Swahili when your brain wants to run back to English. If you only learn one lesson perfectly, make it this one.
+e: Samahani, sielewi neno hili. = Sorry, I don't understand this word.
+e: Unaweza kusema tena? = Can you say it again?
+e: Polepole, tafadhali. = Slowly, please.
+e: Sielewi kila kitu. = I don't understand everything.
+e: Sasa ninaelewa! = Now I understand!
+z: "Samahani" and "pole" both translate as sorry. Use samahani when you did something or need attention. Use pole when something bad happened to the other person.
+c: Otieno tells you something exciting, much too fast.
+- Otieno: Kesho kuna sherehe kubwa nyumbani kwetu! = Tomorrow there's a big party at our house!
+- me: Samahani, sielewi. Unaweza kurudia? = Sorry, I don't understand. Can you repeat?
+- Otieno: Kesho. Kuna sherehe. = Tomorrow. There's a party.
+- me: Sherehe? Sijui neno hili. = Sherehe? I don't know this word.
+- Otieno: Sherehe ni party! Chakula, muziki, marafiki. = Sherehe is a party! Food, music, friends.
+- me: Aa, sasa ninaelewa! Sherehe! = Ah, now I understand! A party!
+- Otieno: Ndiyo! Unakuja? = Yes! Are you coming?
+- me: Ndiyo, asante! Tafadhali, sema polepole kesho. = Yes, thank you! Please, speak slowly tomorrow.
+- Otieno: Haha! Hakuna shida. = Haha! No problem.
+? What is happening tomorrow? | A party | A lesson | A football match
+? How does Otieno help you understand? | He repeats it in short pieces | He writes it down | He speaks louder
+? What do you ask for at the end? | That he speaks slowly | That he brings food | That he speaks English
+y: Unaelewa? = Do you understand? > Hapana, sielewi. Unaweza kurudia? = No, I don't understand. Can you repeat?
+y: Unajua neno "sherehe"? = Do you know the word "sherehe"? > Ndiyo, ninajua! Ni party. = Yes, I know it! It's a party.
+
+#4
+i: Numbers turn up everywhere: ages, phone numbers, children, floors, times. Swahili numbers are built like bricks. Learn one to ten and the tens, and you can say any number up to ninety-nine by joining them with "na".
+e: Nina miaka ishirini na nane. = I'm twenty-eight years old.
+e: Tuna watoto watatu. = We have three children.
+e: Kuna watu wanane hapa. = There are eight people here.
+e: Nina marafiki wawili Kenya. = I have two friends in Kenya.
+e: Ninajua maneno mia moja! = I know one hundred words!
+z: Sita (6), saba (7), tisa (9) and kumi (10) never change, whatever you count. Only 1 to 5 and 8 take a prefix: watu watatu, but watu saba.
+c: Baraka fills in a sign-up sheet for a football team.
+- Baraka: Jina lako ni nani? = What's your name?
+- me: Ninaitwa Alex. = My name is Alex.
+- Baraka: Una miaka mingapi? = How old are you?
+- me: Nina miaka ishirini na tisa. = I'm twenty-nine.
+- Baraka: Namba yako ya simu? = Your phone number?
+- me: Sifuri saba moja mbili, tatu nne tano, sita saba nane. = Zero seven one two, three four five, six seven eight.
+- Baraka: Polepole, tafadhali! Tatu nne tano… = Slowly, please! Three four five…
+- me: Sita saba nane. Mna wachezaji wangapi? = Six seven eight. How many players do you have?
+- Baraka: Kumi. Na wewe, kumi na moja! = Ten. And with you, eleven!
+? How old are you in this scene? | Twenty-nine | Nineteen | Twenty-two
+? How many players do they have before you join? | Ten | Eleven | Nine
+? What does Baraka ask you to do? | Slow down | Write it down | Come back later
+y: Una miaka mingapi? = How old are you? > Nina miaka thelathini na mbili. = I'm thirty-two.
+y: Una kaka na dada wangapi? = How many brothers and sisters do you have? > Nina kaka mmoja na dada wawili. = I have one brother and two sisters.
+
+#5
+i: Prices are where beginners freeze, because sellers say them fast. The system itself is easy: say the big unit first, then how many. Listen more than you read today. Your ear needs this practice more than your eyes.
+e: Mia nne. = Four hundred.
+e: Elfu tatu na mia tano. = Three thousand five hundred.
+e: Kahawa ni mia mbili. = Coffee is two hundred.
+e: Tiketi ni elfu moja. = The ticket is a thousand.
+e: Hii ni elfu tano? = Is this five thousand?
+z: "Mia mbili" is 200, but "mbili mia" means nothing. The unit always leads. Repeat a price back before you pay, and mistakes get fixed kindly.
+c: You and Achieng split the cost of an evening out.
+- Achieng: Tiketi ya filamu ni pesa ngapi? = How much is the film ticket?
+- me: Mia tano. = Five hundred.
+- Achieng: Mia tano kwa mtu mmoja? = Five hundred for one person?
+- me: Ndiyo. Sisi ni wawili. Ni elfu moja. = Yes. There are two of us. It's a thousand.
+- Achieng: Na chakula? = And food?
+- me: Chakula ni mia tatu. Jumla ni elfu moja mia tatu. = Food is three hundred. The total is one thousand three hundred.
+- Achieng: Nina elfu moja tu. = I only have a thousand.
+- me: Hakuna shida. Mimi nina mia tatu. = No problem. I have three hundred.
+- Achieng: Asante! Twende! = Thank you! Let's go!
+? How much is one ticket? | 500 | 1,000 | 300
+? What is the total with food? | 1,300 | 1,500 | 1,030
+? How much does Achieng have? | 1,000 | 300 | 800
+y: Kahawa ni pesa ngapi nyumbani kwenu? = How much is a coffee where you're from? > Kahawa ni mia nne. = A coffee is four hundred.
+y: Una pesa ngapi sasa? = How much money do you have now? > Nina elfu mbili tu. = I only have two thousand.
+
+#6
+i: This lesson gives you "is there any?", "I'd like" and "this one". You learn them at a market stall, but they work in a café, an office or a friend's kitchen. Greet first, always. Then ask.
+e: Kuna wifi hapa? = Is there wifi here?
+e: Naomba maji, tafadhali. = May I have some water, please.
+e: Una kalamu? = Do you have a pen?
+e: Hakuna mtu hapa. = There's nobody here.
+e: Hii ni ya nani? = Whose is this?
+z: "Nataka" is fine at a stall. With friends, elders or in an office, "naomba", I ask for, is warmer. It does the work of could I have.
+c: You're at Achieng's house, trying to help in the kitchen.
+- me: Naomba kisu, tafadhali. = Can I have a knife, please.
+- Achieng: Hii? = This one?
+- me: Ndiyo, hii. Kuna vitunguu? = Yes, this one. Are there onions?
+- Achieng: Hakuna. Vimeisha. = There aren't any. They're finished.
+- me: Una nyanya? = Do you have tomatoes?
+- Achieng: Ndiyo, hizi. Unapika nini? = Yes, these. What are you cooking?
+- me: Sijui! Ninaangalia tu. = I don't know! I'm just looking.
+- Achieng: Haha! Kaa chini. Mimi ninapika. = Haha! Sit down. I'll cook.
+- me: Sawa. Asante! = OK. Thank you!
+? What has run out? | Onions | Tomatoes | Water
+? What are you cooking? | You don't know | Fish | Tomato soup
+? What does Achieng decide? | She'll cook | You'll go shopping | You'll both eat out
+y: Unataka kunywa nini? = What do you want to drink? > Naomba maji, tafadhali. = May I have water, please.
+y: Kuna duka karibu na nyumba yako? = Is there a shop near your home? > Ndiyo, kuna duka kubwa. = Yes, there's a big shop.
+
+#7
+i: No new grammar today. You'll use greetings, numbers, prices and polite requests in one visit to a shop. The aim is a whole exchange from hello to goodbye without stopping to translate.
+e: Leo ninaenda dukani. = I'm going to the shop today.
+e: Nani anapika leo? = Who's cooking today?
+e: Hii ni ya kesho. = This is for tomorrow.
+e: Siku njema, tutaonana kesho. = Have a good day, see you tomorrow.
+e: Ngoja, sina pesa! = Wait, I have no money!
+z: "Haya" has no exact English word. It's OK, right then, off we go. You'll hear it when something is settled or when a visit is ending.
+c: The shopkeeper wants to know all about you.
+- Kamau: Habari ya asubuhi? Karibu! = Good morning. Welcome!
+- me: Nzuri, asante. Naomba mkate na maziwa. = Good, thank you. Bread and milk, please.
+- Kamau: Haya. Wewe ni mgeni hapa? = Right. Are you new here?
+- me: Ndiyo. Ninakaa hapa sasa, karibu na Wanjiku. = Yes. I live here now, near Wanjiku.
+- Kamau: Aa, Wanjiku! Ninamjua. Unapenda Kenya? = Ah, Wanjiku! I know her. Do you like Kenya?
+- me: Sana! Ni pesa ngapi? = A lot! How much is it?
+- Kamau: Mia moja na themanini. = One hundred and eighty.
+- me: Hii ni mia mbili. = Here's two hundred.
+- Kamau: Na chenji yako, ishirini. Siku njema, jirani! = And your change, twenty. Have a good day, neighbour!
+? What do you buy? | Bread and milk | Bread and eggs | Milk and tea
+? Who do you both know? | Wanjiku | Achieng | Otieno
+? How much change do you get? | 20 | 80 | 180
+y: Wewe ni mgeni hapa? = Are you new here? > Ndiyo, ninakaa hapa sasa. = Yes, I live here now.
+y: Leo unafanya nini? = What are you doing today? > Leo ninaenda dukani na ninapika. = Today I'm going to the shop and cooking.
+
+#8
+i: You'll learn how to buy vegetables the way Kenyans do, by the amount of money. The real prize is the pattern behind "nipatie" and "nikatie": do it for me. You'll use it for every favour you ever ask.
+e: Nifungulie mlango, tafadhali. = Open the door for me, please.
+e: Niandikie jina lako. = Write your name for me.
+e: Nisomee hii. = Read this for me.
+e: Nipikie chai. = Make me some tea.
+e: Ninunulie mkate. = Buy me some bread.
+z: To ask for something for someone else, only the front changes: "mpatie Otieno", get it for Otieno. "Nipatie" is for me, always.
+c: Otieno is off to the shop, and everyone wants something.
+- Otieno: Ninaenda dukani. Mnataka nini? = I'm going to the shop. What do you all want?
+- Achieng: Ninunulie maziwa, tafadhali. = Buy me some milk, please.
+- me: Mimi ninataka viazi. Kilo moja. = I want potatoes. One kilo.
+- Otieno: Kubwa au ndogo? = Big or small?
+- me: Kubwa. Na vitunguu vitatu. = Big. And three onions.
+- Otieno: Unapika nini leo? = What are you cooking today?
+- me: Supu ya mboga. Unapenda? = Vegetable soup. Do you like it?
+- Otieno: Sana! Lakini naomba unikatie vipande vidogo. = A lot! But please cut small pieces for me.
+- me: Haha, sawa. Inatosha, nenda! = Haha, OK. That's enough, go!
+? What does Achieng want? | Milk | Potatoes | Bread
+? What are you making? | Vegetable soup | Fried potatoes | Tea
+? How does Otieno like his vegetables? | In small pieces | In big pieces | Not at all
+y: Unapika nini leo? = What are you cooking today? > Leo ninapika supu ya mboga. = Today I'm making vegetable soup.
+y: Unapenda mboga gani? = Which vegetables do you like? > Ninapenda karoti na sukuma. = I like carrots and sukuma.
+
+#9
+i: Choosing fruit teaches you to describe things: ripe, sweet, spoiled, too big. It's also your first look at noun families, the thing that makes Swahili feel strange at first. Don't try to master it today. Just notice how words rhyme with the thing they describe.
+e: Chai hii ni tamu sana. = This tea is very sweet.
+e: Maziwa haya yameharibika. = This milk has gone off.
+e: Chagua moja tu. = Choose just one.
+e: Naweza kuuliza swali? = Can I ask a question?
+e: Nipe nyingine, tafadhali. = Give me another one, please.
+z: Use "hii" when you aren't sure. People will understand, and many Kenyans do it themselves. Right agreement makes you sound polished, but it isn't needed to be understood.
+c: You and Fatuma make fruit salad for a party.
+- Fatuma: Nanasi hili ni tamu? = Is this pineapple sweet?
+- me: Ngoja nionje. Ndiyo, tamu sana! = Let me taste. Yes, very sweet!
+- Fatuma: Na embe? = And the mango?
+- me: Bado haijaiva. Ni ngumu. = It isn't ripe yet. It's hard.
+- Fatuma: Basi tutakula kesho. Tuna ndizi ngapi? = Then we'll eat it tomorrow. How many bananas do we have?
+- me: Sita. Lakini hii imeharibika. = Six. But this one has gone bad.
+- Fatuma: Pole! Tano zinatosha. Marafiki wangapi wanakuja? = Too bad! Five is enough. How many friends are coming?
+- me: Wanane! = Eight!
+- Fatuma: Aisee! Hatuna matunda ya kutosha! = Wow! We don't have enough fruit!
+? What's wrong with the mango? | It isn't ripe | It's rotten | It's too small
+? How many good bananas do they have? | Five | Six | Eight
+? What's the problem at the end? | Not enough fruit | Too much fruit | No pineapple
+y: Unapenda tunda gani? = What fruit do you like? > Ninapenda maembe kwa sababu ni matamu. = I like mangoes because they're sweet.
+y: Unakula matunda kila siku? = Do you eat fruit every day? > Ndiyo, ninakula ndizi kila asubuhi. = Yes, I eat a banana every morning.
+
+#10
+i: Bargaining is half language, half friendliness. The new grammar is the future: change -na- to -ta- and you're talking about later. That one letter gives you promises, plans and offers, far beyond any market.
+e: Nitakuja kesho. = I'll come tomorrow.
+e: Utakula nini? = What will you eat?
+e: Tutaongea baadaye. = We'll talk later.
+e: Atakusaidia. = He or she will help you.
+e: Mvua itanyesha. = It will rain.
+z: Smile, and never insult the goods. "Ni nzuri, lakini ni ghali kwangu", it's lovely but expensive for me, lets both of you keep your pride.
+c: You and Otieno bargain over the weekend instead.
+- Otieno: Jumamosi tutacheza mpira. Utakuja? = On Saturday we'll play football. Will you come?
+- me: Mpira? Hapana! Tutaenda baharini. = Football? No! We'll go to the sea.
+- Otieno: Bahari ni mbali sana! Ni ghali. = The sea is very far! It's expensive.
+- me: Basi, tutatembea msituni? = Well, shall we walk in the forest?
+- Otieno: Saa ngapi? Mimi ninalala sana Jumamosi. = What time? I sleep a lot on Saturdays.
+- me: Saa nne asubuhi. Nitaleta chakula. = Ten in the morning. I'll bring food.
+- Otieno: Chakula? Haya, tumekubaliana! = Food? OK, it's a deal!
+- me: Na wewe utaleta maji. = And you'll bring water.
+- Otieno: Sawa. Lakini Jumapili tutacheza mpira! = OK. But on Sunday we'll play football!
+? What do they agree to do on Saturday? | Walk in the forest | Go to the sea | Play football
+? What changes Otieno's mind? | Food | Money | The weather
+? What will Otieno bring? | Water | Food | A ball
+y: Utafanya nini kesho? = What will you do tomorrow? > Kesho nitafanya kazi na nitapika. = Tomorrow I'll work and cook.
+y: Utaenda wapi mwaka huu? = Where will you go this year? > Nitaenda Kenya! = I'll go to Kenya!
+
+#11
+i: Food shopping again, but watch the tiny word that joins two things: ya, wa, la, cha, za. It means of, and it's in almost every Swahili sentence longer than four words. Learn it here with meat and tea, then use it for friends, work and family.
+e: Rafiki wa Otieno. = Otieno's friend.
+e: Nyumba ya Wanjiku. = Wanjiku's house.
+e: Kitabu cha Kiswahili. = A Swahili book.
+e: Jina la mtoto. = The child's name.
+e: Chakula cha jioni. = Dinner.
+z: English says "Otieno's friend"; Swahili flips it to "friend of Otieno". The thing comes first and the owner second: rafiki wa Otieno.
+c: Planning who brings what to a shared meal.
+- Mercy: Jioni ya leo tunakula pamoja. Nani analeta nini? = We're eating together this evening. Who's bringing what?
+- me: Nitaleta kilo moja ya nyama. = I'll bring a kilo of meat.
+- Mercy: Nyama ya kuku au ya ng'ombe? = Chicken or beef?
+- me: Ya kuku. Rafiki wa Otieno hali nyama ya ng'ombe. = Chicken. Otieno's friend doesn't eat beef.
+- Mercy: Vizuri. Kaka wa Achieng ataleta samaki. = Good. Achieng's brother will bring fish.
+- me: Na chakula cha watoto? = And food for the children?
+- Mercy: Mayai na mkate. Wao hupenda hiyo. = Eggs and bread. They like that.
+- me: Tunakula saa ngapi? = What time are we eating?
+- Mercy: Saa moja jioni. Usichelewe! = Seven in the evening. Don't be late!
+? Why do you choose chicken? | Otieno's friend doesn't eat beef | It's cheaper | The children asked
+? Who is bringing fish? | Achieng's brother | Mercy | Otieno
+? What time is dinner? | Seven | One | Eight
+y: Chakula cha nyumbani kwenu ni nini? = What's the food of your home? > Ni nyama ya kuku na viazi. = It's chicken and potatoes.
+y: Rafiki yako mkubwa ni nani? = Who's your best friend? > Ni Sara. Yeye ni rafiki wa familia pia. = It's Sara. She's a friend of the family too.
+
+#12
+i: Almost everyone in Kenya pays by phone with M-Pesa. Alongside that, you'll practise a pattern worth gold: want to, can, need to and like to, each followed by a ku- verb. One frame, hundreds of sentences.
+e: Ninataka kulala. = I want to sleep.
+e: Naweza kukusaidia? = Can I help you?
+e: Ninahitaji kuongea nawe. = I need to talk to you.
+e: Siwezi kuja leo. = I can't come today.
+e: Unataka kujaribu? = Do you want to try?
+z: Drop "to" thinking: "nataka kwenda" already means I want to go. Kwenda and kula keep their ku-, even after nina-: ninakwenda or ninaenda, ninakula.
+c: You owe Achieng for the film, and the phone won't cooperate.
+- me: Achieng, nataka kukulipa pesa ya tiketi. = Achieng, I want to pay you the ticket money.
+- Achieng: Sawa. Unaweza kutuma na M-Pesa. = OK. You can send it by M-Pesa.
+- me: Naomba namba yako. = Your number, please.
+- Achieng: Sifuri saba mbili mbili… Unaandika? = Zero seven two two… Are you writing?
+- me: Ndiyo. Nimetuma mia tano. Umeipata? = Yes. I've sent five hundred. Have you got it?
+- Achieng: Bado. Ngoja… Ndiyo, nimeipata! = Not yet. Wait… Yes, I've got it!
+- me: Vizuri! Sasa sina pesa. Siwezi kununua kahawa! = Great! Now I have no money. I can't buy coffee!
+- Achieng: Haha! Hakuna shida. Mimi nitalipa. = Haha! No problem. I'll pay.
+- me: Wewe ni rafiki mzuri. = You're a good friend.
+? Why do you send Achieng money? | For the ticket | For coffee | For food
+? How much do you send? | 500 | 200 | 1,000
+? Who pays for the coffee? | Achieng | You | Nobody
+y: Unataka kufanya nini leo? = What do you want to do today? > Ninataka kupumzika na kusoma. = I want to rest and read.
+y: Unaweza kufanya nini vizuri? = What can you do well? > Ninaweza kupika vizuri. = I can cook well.
+
+#13
+i: You've met this pattern already. Today you get every person, with the not forms too, so you can talk about anyone: my mother works, my friends don't eat meat, we're cooking. This table is the engine of the language. Say it aloud like a song until it's boring.
+e: Mama yangu anafanya kazi. = My mother works.
+e: Marafiki zangu hawali nyama. = My friends don't eat meat.
+e: Hatujui. = We don't know.
+e: Mnafanya nini? = What are you all doing?
+e: Otieno hafanyi kazi leo. = Otieno isn't working today.
+z: The two that get mixed up are "a-" and "wa-": anapika is one person cooking, wanapika is several. And "m-" is you all: mnapika.
+c: Achieng asks about the people in your life.
+- Achieng: Familia yako inafanya nini? = What does your family do?
+- me: Mama yangu ni daktari. Baba hafanyi kazi sasa. = My mother is a doctor. My father doesn't work now.
+- Achieng: Na wewe unafanya kazi gani? = And what work do you do?
+- me: Ninafanya kazi nyumbani, kwa kompyuta. = I work at home, on a computer.
+- Achieng: Unapenda? = Do you like it?
+- me: Ndiyo, lakini ninahitaji kuongea na watu! = Yes, but I need to talk to people!
+- Achieng: Sisi tunapika pamoja kila Ijumaa. Unapenda kupika? = We cook together every Friday. Do you like cooking?
+- me: Ndiyo! Lakini sili nyama. = Yes! But I don't eat meat.
+- Achieng: Hakuna shida. Otieno pia hali nyama. = No problem. Otieno doesn't eat meat either.
+? What does your mother do? | She's a doctor | She works at home | She doesn't work
+? What do Achieng and her friends do on Fridays? | Cook together | Play football | Work
+? Who else doesn't eat meat? | Otieno | Achieng | Your father
+y: Familia yako inafanya nini? = What does your family do? > Dada yangu anasoma, na baba yangu anafanya kazi. = My sister studies, and my father works.
+y: Marafiki zako wanapenda nini? = What do your friends like? > Wanapenda muziki na kusafiri. = They like music and travelling.
+
+#14
+i: A full shopping trip from start to finish, with small talk in between. Treat it as a rehearsal: say your lines before you look at them. The chat matters as much as the shopping, because regular customers who chat get treated like friends.
+e: Leo nimebeba vitu vingi. = I'm carrying a lot of things today.
+e: Jana ilikuwa siku nzuri. = Yesterday was a good day.
+e: Kesho utakuwa wapi? = Where will you be tomorrow?
+e: Bei zimepanda sana. = Prices have gone up a lot.
+e: Hesabu yangu si nzuri! = My maths isn't good!
+z: "Ilikuwa" is it was and "itakuwa" is it will be. Two words, and you can now talk about yesterday and tomorrow without any other grammar.
+c: The seller you know best asks why you're buying so much.
+- Mama Njeri: Karibu, rafiki! Leo unanunua vitu vingi. = Welcome, friend! You're buying a lot today.
+- me: Ndiyo, kesho nina wageni. = Yes, I have guests tomorrow.
+- Mama Njeri: Wageni wangapi? = How many guests?
+- me: Watu sita. Ninapika kwa mara ya kwanza! = Six people. I'm cooking for the first time!
+- Mama Njeri: Usijali! Utapika nini? = Don't worry! What will you cook?
+- me: Pilau. Ni ngumu? = Pilau. Is it hard?
+- Mama Njeri: Hapana, ni rahisi. Kwanza kaanga vitunguu vizuri. = No, it's easy. First fry the onions well.
+- me: Asante. Utakuja pia? = Thank you. Will you come too?
+- Mama Njeri: Haya, nitakuja kuonja! = OK, I'll come and taste it!
+? Why are you buying so much? | You have guests tomorrow | It's cheap today | You're travelling
+? What will you cook? | Pilau | Fish | Soup
+? What will Mama Njeri do? | Come and taste it | Cook it for you | Stay at the market
+y: Jana ilikuwa vipi? = How was yesterday? > Jana ilikuwa nzuri. Nilipumzika. = Yesterday was good. I rested.
+y: Kesho utakuwa wapi? = Where will you be tomorrow? > Kesho nitakuwa kazini. = Tomorrow I'll be at work.
+
+#15
+i: Asking the way is easy. Understanding the answer is the hard part, so today focuses on the five or six words that every answer contains: straight, left, right, near, far, next to. Repeat what you heard back to the person. It buys time and catches mistakes.
+e: Niko karibu na shule. = I'm near the school.
+e: Nyumba yangu iko kushoto. = My house is on the left.
+e: Benki iko mbali? = Is the bank far?
+e: Otieno yuko nyumbani. = Otieno is at home.
+e: Tuko njiani. = We're on the way.
+z: People often point and say "pale", over there, or "hapo mbele", just ahead, even for a long walk. Ask "Dakika ngapi kwa miguu?", how many minutes on foot?
+c: You guide Akinyi to your new house by phone.
+- Akinyi: Nimefika! Lakini nyumba yako iko wapi? = I've arrived! But where's your house?
+- me: Uko wapi sasa? = Where are you now?
+- Akinyi: Niko mbele ya kanisa kubwa. = I'm in front of a big church.
+- me: Vizuri. Nenda moja kwa moja, halafu pinda kulia. = Good. Go straight on, then turn right.
+- Akinyi: Kulia… sawa. Kuna duka hapa. = Right… OK. There's a shop here.
+- me: Ndiyo! Nyumba yangu iko karibu na duka. = Yes! My house is next to the shop.
+- Akinyi: Ina mlango wa kijani? = Does it have a green door?
+- me: Hapana, huyo ni jirani. Mimi nina mlango mweupe. = No, that's the neighbour. I have a white door.
+- Akinyi: Ninakuona! = I can see you!
+? Where is Akinyi at the start? | In front of a church | At the shop | At the station
+? Where does she have to turn? | Right | Left | She doesn't turn
+? What colour is your door? | White | Green | Red
+y: Nyumba yako iko wapi? = Where's your home? > Nyumba yangu iko karibu na shule. = My home is near the school.
+y: Uko wapi sasa? = Where are you now? > Niko nyumbani, jikoni. = I'm at home, in the kitchen.
+
+#16
+i: On matatus and motorbike taxis you give short, clear commands. Today you learn to make them, to soften them and to say don't. You'll also use them with friends every day: come, wait, look, sit, don't worry.
+e: Njoo hapa! = Come here!
+e: Ngoja kidogo. = Wait a moment.
+e: Usisahau simu yako. = Don't forget your phone.
+e: Nisaidie, tafadhali. = Help me, please.
+e: Kaa hapa. = Sit here.
+z: To more than one person, add -ni: "njooni", come, all of you; "ngojeni", wait, all of you.
+c: Two friends of yours share a very full matatu.
+- Brian: Njoo, kuna nafasi hapa! = Come, there's space here!
+- me: Asante. Songa kidogo, Baraka. = Thank you. Move over a bit, Baraka.
+- Baraka: Hakuna nafasi! Weka mfuko chini. = There's no space! Put the bag down.
+- me: Sawa. Tunaenda wapi? = OK. Where are we going?
+- Brian: Ngong. Tutatembea milimani. = Ngong. We'll walk in the hills.
+- me: Vizuri! Tutashuka wapi? = Great! Where do we get off?
+- Brian: Usijali, nitakuambia. = Don't worry, I'll tell you.
+- Baraka: Brian, amka! Tumefika! = Brian, wake up! We're here!
+- me: Simama hapa, tafadhali! = Stop here, please!
+? Where are they going? | The hills at Ngong | The coast | A football match
+? What should you put down? | The bag | The phone | The food
+? Why does Baraka shout? | Brian fell asleep | Brian is lost | The driver is angry
+y: Unaenda kazini vipi? = How do you go to work? > Ninaenda kwa basi. = I go by bus.
+y: Unapenda kutembea au kwenda kwa gari? = Do you like walking or going by car? > Ninapenda kutembea. = I like walking.
+
+#17
+i: This one surprises everyone. Swahili counts the hours from sunrise, so seven in the morning is hour one. It feels odd for a week and then becomes natural. Until it does, add six in your head and always name the part of the day.
+e: Ni saa moja asubuhi. = It's seven in the morning.
+e: Ninalala saa tano usiku. = I go to sleep at eleven at night.
+e: Kazi inaanza saa tatu. = Work starts at nine.
+e: Chakula cha jioni ni saa mbili usiku. = Dinner is at eight in the evening.
+e: Leo ni Jumanne. = Today is Tuesday.
+z: Days follow a count too. Jumamosi, Saturday, is day one, then Jumapili two, Jumatatu three, Jumanne four, Jumatano five. Then come Alhamisi and Ijumaa.
+c: Making a plan with Mercy, who is always busy.
+- me: Mercy, una muda Jumatano? = Mercy, do you have time on Wednesday?
+- Mercy: Jumatano ninafanya kazi. Alhamisi je? = On Wednesday I'm working. What about Thursday?
+- me: Alhamisi ni sawa. Saa ngapi? = Thursday is fine. What time?
+- Mercy: Saa kumi jioni. = Four in the afternoon.
+- me: Saa kumi ya Kiswahili? Yaani, saa kumi jioni, si usiku? = Swahili ten? I mean, four in the afternoon, not at night?
+- Mercy: Ndiyo! Saa kumi ya Kiswahili. = Yes! Swahili ten.
+- me: Vizuri. Halafu saa kumi na moja ninaenda darasani. = Good. Then at five I'm going to class.
+- Mercy: Darasa la nini? = A class in what?
+- me: Kiswahili! Kila Alhamisi. = Swahili! Every Thursday.
+? Which day do they choose? | Thursday | Wednesday | Tuesday
+? What time will they meet, on an English clock? | Four in the afternoon | Ten in the morning | Ten at night
+? Where do you go afterwards? | To a Swahili class | To work | Home
+y: Unaamka saa ngapi? = What time do you wake up? > Ninaamka saa moja asubuhi. = I wake up at seven in the morning.
+y: Leo ni siku gani? = What day is it today? > Leo ni Jumapili. = Today is Sunday.
+
+#18
+i: Eating is where most friendships happen. You'll learn to order, to say what you can't eat, and to praise the food, which always goes down well. The grammar is describing words: they come after the thing and copy its first letters.
+e: Watu wazuri. = Good people.
+e: Chakula kizuri. = Good food.
+e: Nyumba nzuri. = A nice house.
+e: Mtoto mdogo. = A small child.
+e: Una kiu? Kunywa maji. = Are you thirsty? Drink some water.
+z: Saying "hapana" to food can sound abrupt. "Asante, nimeshiba", thank you, I'm full, is the polite way out, and it works even when your host insists twice.
+c: Dinner at Wanjiku's. There is a lot of food.
+- Wanjiku: Karibu mezani! Una njaa? = Come to the table! Are you hungry?
+- me: Ndiyo, nina njaa sana. Chakula kinanukia vizuri! = Yes, I'm very hungry. The food smells good!
+- Wanjiku: Hii ni githeri, na hii ni kachumbari. = This is githeri, and this is kachumbari.
+- me: Githeri ni nini? = What's githeri?
+- Wanjiku: Ni mahindi na maharagwe. Onja! = It's maize and beans. Taste it!
+- me: Ni kitamu sana! Nani amepika? = It's delicious! Who cooked it?
+- Wanjiku: Brian! Anajua kupika vizuri. Niongeze? = Brian! He knows how to cook well. Shall I add some?
+- me: Asante, nimeshiba kabisa. = Thank you, I'm completely full.
+- Wanjiku: Kidogo tu! = Just a little!
+- me: Haha! Haya, kidogo tu. = Haha! OK, just a little.
+? What is githeri made of? | Maize and beans | Rice and meat | Potatoes and fish
+? Who cooked? | Brian | Wanjiku | You
+? What happens when you say you're full? | You get a little more anyway | She takes your plate | She's offended
+y: Unapenda chakula gani? = What food do you like? > Ninapenda wali na samaki. = I like rice and fish.
+y: Huli nini? = What don't you eat? > Sili nyama. = I don't eat meat.
+
+#19
+i: Your new home will need small repairs sooner or later. The grammar is -me-, has happened: it's broken, they've gone, I've lost it. It's one of the most common sounds in spoken Swahili, because people use it to say how things are right now.
+e: Nimefika. = I've arrived.
+e: Umeelewa? = Have you understood?
+e: Otieno ameenda. = Otieno has gone.
+e: Bado sijalala. = I haven't slept yet.
+e: Tumemaliza kazi. = We've finished the work.
+z: Swahili often uses -me- where English says is: "amelala" is he's asleep, "nimechoka" I'm tired, "imefungwa" it's closed.
+c: Your first evening in the new flat. Wanjiku checks on you.
+- Wanjiku: Habari ya nyumba mpya? Umepumzika? = How's the new home? Have you rested?
+- me: Bado! Nimebeba vitu siku nzima. = Not yet! I've been carrying things all day.
+- Wanjiku: Pole! Kila kitu kiko sawa? = Sorry! Is everything OK?
+- me: Taa ya jikoni haifanyi kazi. = The kitchen light doesn't work.
+- Wanjiku: Umebadilisha balbu? = Have you changed the bulb?
+- me: Ndiyo, lakini bado hakuna mwanga. = Yes, but there's still no light.
+- Wanjiku: Ninajua fundi mzuri. Nitampigia simu. = I know a good repairman. I'll call him.
+- me: Asante! Atakuja lini? = Thank you! When will he come?
+- Wanjiku: Kesho asubuhi. Leo unakula nyumbani kwetu. Kuna mwanga huko! = Tomorrow morning. Today you eat at our house. There's light there!
+? What doesn't work? | The kitchen light | The fridge | The tap
+? Who will Wanjiku call? | A repairman | The landlord | Brian
+? Where will you eat tonight? | At Wanjiku's | At home in the dark | At a restaurant
+y: Umekula leo? = Have you eaten today? > Ndiyo, nimekula wali. = Yes, I've eaten rice.
+y: Nyumba yako ina nini? = What does your home have? > Ina vyumba viwili na jiko kubwa. = It has two rooms and a big kitchen.
+
+#20
+i: You'll rarely need these lines, and when you do you'll be stressed, so learn them until they come out by themselves. The pattern is simple: the body part does the hurting. For how you feel in general, use "nina", I have.
+e: Mgongo unaniuma. = My back hurts.
+e: Nina mafua. = I have a cold.
+e: Mtoto ana homa. = The child has a fever.
+e: Umekunywa dawa? = Have you taken medicine?
+e: Ninahisi vizuri leo. = I feel well today.
+z: You drink medicine in Swahili, even tablets: "kunywa dawa". In Kenya, emergency numbers are 999 and 112.
+c: Otieno visits you with soup.
+- Otieno: Hodi! Habari ya mgonjwa? = Hello, may I come in? How's the patient?
+- me: Karibu. Kichwa kinaniuma, na nina homa kidogo. = Come in. My head hurts, and I have a slight fever.
+- Otieno: Pole sana. Tangu lini? = I'm so sorry. Since when?
+- me: Tangu jana usiku. Sijalala vizuri. = Since last night. I haven't slept well.
+- Otieno: Umeenda kwa daktari? = Have you been to the doctor?
+- me: Bado. Nimekunywa dawa na maji mengi. = Not yet. I've taken medicine and a lot of water.
+- Otieno: Vizuri. Nimeleta supu. Na kesho tutaenda hospitali pamoja. = Good. I've brought soup. And tomorrow we'll go to hospital together.
+- me: Asante, Otieno. Wewe ni rafiki wa kweli. = Thank you, Otieno. You're a true friend.
+- Otieno: Pumzika sasa. Ugua pole! = Rest now. Get well soon!
+? What's wrong with you? | A headache and a slight fever | A stomach ache | A broken leg
+? Since when? | Last night | This morning | Three days ago
+? What will happen tomorrow? | You'll go to hospital together | Otieno will bring medicine | You'll go to work
+y: Unajisikiaje leo? = How do you feel today? > Ninajisikia vizuri, asante. = I feel well, thank you.
+y: Unafanya nini ukiwa mgonjwa? = What do you do when you're ill? > Ninalala na ninakunywa chai. = I sleep and drink tea.
+
+#21
+i: A checkpoint for living your daily life: being late, asking favours, saying thank you properly. Nothing new, just everything together. If a line feels slow, repeat it five times before you go on.
+e: Leo nina kazi nyingi. = I have a lot of work today.
+e: Pole, nimesahau. = Sorry, I forgot.
+e: Naweza kukaa na nyinyi? = Can I sit with you all?
+e: Unajua kwa nini amechelewa? = Do you know why he's late?
+e: Asante kwa kunisaidia. = Thank you for helping me.
+z: "Pole kwa…" plus a ku- verb is the everyday apology: "pole kwa kuchelewa", sorry for being late; "pole kwa kelele", sorry about the noise.
+c: You arrive late at Achieng's, and it's a long story.
+- Achieng: Umechelewa! Tunakungoja tangu saa nane. = You're late! We've been waiting since two.
+- me: Pole sana! Leo nina mambo mengi. = I'm so sorry! I've got a lot on today.
+- Achieng: Nini kimetokea? = What's happened?
+- me: Kwanza basi limeharibika. Halafu nimepotea! = First the bus broke down. Then I got lost!
+- Achieng: Maskini! Umetembea? = Poor you! Did you walk?
+- me: Ndiyo, dakika arobaini. Mzee mmoja amenisaidia. = Yes, forty minutes. An old man helped me.
+- Achieng: Kwa Kiswahili? = In Swahili?
+- me: Kwa Kiswahili tu! Hajui Kiingereza. = Only in Swahili! He doesn't know English.
+- Achieng: Basi umefaulu! Kaa, kula. = Then you've passed! Sit down, eat.
+? What happened first? | The bus broke down | You got lost | You overslept
+? How long did you walk? | Forty minutes | Fourteen minutes | Four hours
+? Why is Achieng impressed? | You managed in Swahili | You walked fast | You brought food
+y: Kwa nini umechelewa? = Why are you late? > Pole! Basi limechelewa. = Sorry! The bus was late.
+y: Nani anakusaidia? = Who helps you? > Rafiki yangu ananisaidia sana. = My friend helps me a lot.
+
+#22
+i: In Kenya, family is the first real topic, and people will ask directly about children, marriage and parents. They're being warm, not nosy. Prepare your own answers and always ask back, because people love to talk about theirs.
+e: Dada yangu anaitwa Sara. = My sister is called Sara.
+e: Wazazi wangu wanakaa Ulaya. = My parents live in Europe.
+e: Kaka yako ana miaka mingapi? = How old is your brother?
+e: Nyumba yetu ni ndogo. = Our house is small.
+e: Hawa ni watoto wake. = These are his or her children.
+z: "Kaka" is brother and "dada" is sister, but you'll hear both for friends and strangers too. A woman your age may be called dada, an older one mama.
+c: Mama Achieng asks the questions every mother asks.
+- Mama Achieng: Una ndugu wangapi? = How many brothers and sisters do you have?
+- me: Nina kaka mmoja na dada mmoja. = I have one brother and one sister.
+- Mama Achieng: Wao wako wapi? = Where are they?
+- me: Kaka yangu yuko Ulaya. Dada yangu anasoma. = My brother is in Europe. My sister is studying.
+- Mama Achieng: Wewe umeoa? Au umeolewa? = Are you married?
+- me: Bado! Ninangoja mtu mzuri. = Not yet! I'm waiting for a good person.
+- Mama Achieng: Haha! Nina mtoto mmoja… = Haha! I have a child…
+- Achieng: Mama! Tafadhali! = Mum! Please!
+- me: Haha! Familia yako ni nzuri sana, Achieng. = Haha! Your family is lovely, Achieng.
+? How many siblings do you have? | Two | One | Three
+? Are you married in this scene? | Not yet | Yes | You won't say
+? Why does Achieng interrupt? | Her mother is matchmaking | The food is ready | She's leaving
+y: Una kaka au dada? = Do you have a brother or sister? > Ndiyo, nina dada mmoja. Anaitwa Sara. = Yes, I have one sister. Her name is Sara.
+y: Wazazi wako wako wapi? = Where are your parents? > Wazazi wangu wako Ulaya. = My parents are in Europe.
+y: Familia yako inapenda kufanya nini? = What does your family like doing? > Tunapenda kula pamoja. = We like eating together.
+
+#23
+i: With the past tense you can finally tell people what happened. It's one letter's change: -na- becomes -li-. The negative is stranger, because -li- turns into -ku-, so give that extra practice. By tonight you should be able to describe yesterday.
+e: Nilikula samaki jana. = I ate fish yesterday.
+e: Sikula nyama. = I didn't eat meat.
+e: Tulikutana mjini. = We met in town.
+e: Hawakuja. = They didn't come.
+e: Ulilala vizuri? = Did you sleep well?
+z: Don't say "si-li-": the not form drops -li- completely. Nilienda, I went. Sikuenda, I didn't go.
+c: Monday morning. Baraka wants to hear about your weekend.
+- Baraka: Wikendi yako ilikuwaje? = How was your weekend?
+- me: Nzuri sana! Jumamosi tulienda Naivasha. = Very good! On Saturday we went to Naivasha.
+- Baraka: Aisee! Mliona nini? = Wow! What did you see?
+- me: Tuliona viboko ziwani. Niliogopa sana! = We saw hippos in the lake. I was very scared!
+- Baraka: Haha! Mlilala huko? = Haha! Did you stay the night there?
+- me: Hapana, hatukulala. Tulirudi jioni. = No, we didn't. We came back in the evening.
+- Baraka: Na Jumapili ulifanya nini? = And what did you do on Sunday?
+- me: Sikufanya kitu! Nilipumzika nyumbani. Na wewe? = I did nothing! I rested at home. And you?
+- Baraka: Nilicheza mpira. Hatukushinda. = I played football. We didn't win.
+- me: Pole! Mtashinda wiki ijayo. = Sorry! You'll win next week.
+? What did you see at Naivasha? | Hippos | Lions | Elephants
+? Did you sleep there? | No, you came back in the evening | Yes, one night | Yes, two nights
+? How did Baraka's team do? | They didn't win | They won | They didn't play
+y: Ulifanya nini jana? = What did you do yesterday? > Jana nilifanya kazi, halafu nilipika. = Yesterday I worked, then I cooked.
+y: Ulikula nini asubuhi? = What did you eat this morning? > Nilikula mkate na mayai. = I ate bread and eggs.
+y: Wikendi yako ilikuwaje? = How was your weekend? > Ilikuwa nzuri. Nilikutana na marafiki. = It was good. I met friends.
+
+#24
+i: Invitations are how you go from knowing people to having a life there. You'll learn to suggest, accept, and refuse without hurting anyone. Notice "nikipata nafasi", if I get a chance: it's a soft way to say probably not.
+e: Ukija, tutapika. = If you come, we'll cook.
+e: Nikichoka, nitalala. = If I get tired, I'll sleep.
+e: Tuongee kesho. = Let's talk tomorrow.
+e: Sitasahau. = I won't forget.
+e: Hawatakuja leo. = They won't come today.
+z: A Kenyan "labda" or "nitajaribu", I'll try, is often a kind no. If you need to know for sure, ask "Utakuja kweli?", will you really come?
+c: Three friends try to plan one weekend.
+- Achieng: Jumamosi ni siku yangu ya kuzaliwa! Mtakuja? = Saturday is my birthday! Will you come?
+- me: Hongera! Bila shaka nitakuja. Nilete nini? = Congratulations! Of course I'll come. What should I bring?
+- Achieng: Usilete kitu. Njoo na njaa! = Don't bring anything. Come hungry!
+- Otieno: Pole, sitaweza. Nitakuwa Kisumu. = Sorry, I won't be able to. I'll be in Kisumu.
+- Achieng: Otieno! Kila mwaka! = Otieno! Every year!
+- Otieno: Nikirudi mapema, nitakuja. Labda jioni. = If I get back early, I'll come. Maybe in the evening.
+- me: Tukutane saa ngapi? = What time shall we meet?
+- Achieng: Saa tisa. Mvua ikinyesha, tutakaa ndani. = Three o'clock. If it rains, we'll stay inside.
+- me: Sawa. Nitaleta keki! = OK. I'll bring a cake!
+? What is happening on Saturday? | Achieng's birthday | Otieno's wedding | A trip to Kisumu
+? Why might Otieno miss it? | He'll be in Kisumu | He's ill | He forgot
+? What will you bring? | A cake | Nothing | Drinks
+y: Utafanya nini wikendi? = What will you do at the weekend? > Nikipata nafasi, nitaenda kuogelea. = If I get a chance, I'll go swimming.
+y: Unataka kuja nyumbani kwetu Jumapili? = Do you want to come to our house on Sunday? > Ningependa kuja, asante! = I'd love to come, thank you!
+
+#25
+i: Opinions turn an exchange of facts into a conversation. Start with "ninafikiri", I think, and compare things with "kuliko", more than. Kenyans enjoy a friendly argument about food, football and which town is best, so have a view.
+e: Ninafikiri Achieng yuko sahihi. = I think Achieng is right.
+e: Kahawa ni bora kuliko chai. = Coffee is better than tea.
+e: Leo kuna joto kuliko jana. = Today is hotter than yesterday.
+e: Sikubali! = I don't agree!
+e: Kwa nini unafikiri hivyo? = Why do you think so?
+z: "Nzuri" is good, and "bora" is better. Don't say "bora zaidi kuliko" every time: "bora kuliko" is enough.
+c: City or village? Everyone at the table has an opinion.
+- Baraka: Ninafikiri kijiji ni bora kuliko mji. = I think the village is better than the city.
+- Mercy: Sikubali! Mjini kuna kazi na maisha. = I don't agree! In the city there's work and life.
+- Baraka: Na kelele! Na hewa mbaya! = And noise! And bad air!
+- me: Baraka yuko sahihi kidogo. Kijijini kuna amani. = Baraka is a little bit right. There's peace in the village.
+- Mercy: Lakini utafanya nini huko jioni? Kulala? = But what will you do there in the evening? Sleep?
+- Baraka: Ndiyo! Kulala ni kuzuri! = Yes! Sleeping is good!
+- Mercy: Alex, unaonaje? Wewe unapenda nini zaidi? = Alex, what do you think? What do you like more?
+- me: Inategemea. Ninapenda mji wiki nzima, na kijiji wikendi. = It depends. I like the city all week, and the village at the weekend.
+- Mercy: Jibu zuri! = Good answer!
+? What does Baraka dislike about the city? | Noise and bad air | The prices | The people
+? What does Mercy say the city has? | Work and life | Peace | Good food
+? What's your answer? | Both, at different times | The village | The city
+y: Unapenda mji au kijiji? Kwa nini? = Do you like the city or the village? Why? > Ninapenda mji kwa sababu kuna watu wengi. = I like the city because there are a lot of people.
+y: Kiswahili ni kigumu kuliko Kiingereza? = Is Swahili harder than English? > Ninafikiri Kiswahili ni rahisi zaidi. = I think Swahili is easier.
+y: Hali ya hewa ikoje leo? = What's the weather like today? > Leo kuna baridi, na mvua inanyesha. = It's cold today, and it's raining.
+
+#26
+i: On the phone there are no hands or faces to help you, so it's the best listening test there is. Phone calls also show you where "me" and "you" live inside the verb. Once you hear the little -ni- and -ku-, fast speech starts to open up.
+e: Nitakuambia. = I'll tell you.
+e: Utaniambia? = Will you tell me?
+e: Alinipigia jana. = He called me yesterday.
+e: Tutawasaidia. = We'll help them.
+e: Ninakusubiri nje. = I'm waiting for you outside.
+z: Many calls end with several goodbyes: "Haya… sawa… haya, kwaheri!" Don't hang up after the first one.
+c: Achieng calls on a terrible line, with good news.
+- Achieng: Halo? Unanisikia? = Hello? Can you hear me?
+- me: Sikusikii vizuri! Uko wapi? = I can't hear you well! Where are you?
+- Achieng: Niko kwenye basi. Nina habari nzuri! = I'm on the bus. I have good news!
+- me: Niambie! = Tell me!
+- Achieng: Nimepata kazi! Walinipigia simu leo. = I've got the job! They called me today.
+- me: Hongera sana! Utaanza lini? = Congratulations! When will you start?
+- Achieng: Jumatatu. Halo? Halo? = Monday. Hello? Hello?
+- me: Niko hapa. Mtandao unasumbua. Nitakupigia baadaye. = I'm here. The network is playing up. I'll call you later.
+- Achieng: Sawa! Tutasherehekea leo! = OK! We'll celebrate today!
+- me: Bila shaka! Haya, kwaheri. = Of course! OK, bye.
+? What is Achieng's news? | She got the job | She's moving house | She's getting married
+? When does she start? | Monday | Today | Next month
+? Why do you stop the call? | The line is bad | You're busy | The bus arrived
+y: Nani alikupigia simu leo? = Who called you today? > Mama yangu alinipigia. = My mother called me.
+y: Unapenda kupiga simu au kutuma ujumbe? = Do you prefer calling or sending messages? > Ninapenda kutuma ujumbe. = I like sending messages.
+
+#27
+i: Being friendly doesn't mean saying yes to everything. This lesson gives you calm, clear ways to refuse, to set a limit and to get help. Said with a smile, "hapana, asante" is not rude. Said twice, it's still not rude.
+e: Usinisubiri. = Don't wait for me.
+e: Usiogope. = Don't be afraid.
+e: Sitaki kuongea sasa. = I don't want to talk now.
+e: Nimeitwa na rafiki yangu. = I've been called by my friend.
+e: Simu yake iliibiwa. = His phone was stolen.
+z: A firm no needs no reason. If you give one, some people will bargain with it. "Si leo, asante" and keep walking is enough.
+c: Baraka wants to borrow money. Again.
+- Baraka: Rafiki yangu, unaweza kunisaidia na elfu tano? = My friend, can you help me with five thousand?
+- me: Pole, siwezi. = Sorry, I can't.
+- Baraka: Kidogo tu! Nitakulipa wiki ijayo. = Just a little! I'll pay you next week.
+- me: Baraka, bado hujanilipa ile elfu mbili. = Baraka, you still haven't paid me that two thousand.
+- Baraka: Kweli… Pole, nilisahau. = True… Sorry, I forgot.
+- me: Hakuna shida, lakini leo nimesema hapana. = No problem, but today I've said no.
+- Baraka: Sawa, ninaelewa. Usikasirike. = OK, I understand. Don't be angry.
+- me: Sijakasirika! Twende tunywe chai. = I'm not angry! Let's go and drink tea.
+- Baraka: Utalipa wewe? = Will you pay?
+- me: Baraka! = Baraka!
+? How much does Baraka ask for? | 5,000 | 2,000 | 500
+? Why are you careful? | He hasn't paid you back | You have no money | You don't know him
+? How does it end? | As friends, with tea | In a fight | With a loan
+y: Unaweza kunikopesha elfu kumi? = Can you lend me ten thousand? > Pole, siwezi. = Sorry, I can't.
+y: Njoo sasa hivi! = Come right now! (You're busy.) > Si leo, asante. Nina kazi. = Not today, thank you. I have work.
+
+#28
+i: What you've learned is standard Swahili, and it works everywhere. In Nairobi you'll also hear Sheng, the city's playful slang. Aim to understand it and enjoy it. Using a word or two with friends gets a laugh; using it with a grandmother doesn't.
+e: Niko busy leo. = I'm busy today.
+e: Uko wapi saa hii? = Where are you right now?
+e: Sawa sawa, tuonane. = Alright, see you.
+e: Nitakucheki baadaye. = I'll check in with you later.
+e: Hiyo ni poa sana. = That's really cool.
+z: Sheng changes from one area and one year to the next. If a word isn't in any dictionary, just ask: "Hiyo ni Sheng? Inamaanisha nini?"
+c: Brian texts you, and half of it isn't in your book.
+- Brian: Niaje! Uko wapi saa hii? = Hey! Where are you right now?
+- me: Niko kwa nyumba. Uko aje? = I'm at home. How are you?
+- Brian: Niko fiti! Leo kuna sherehe kwa Kevo. = I'm great! There's a party at Kevo's today.
+- me: Kevo ni nani? = Who's Kevo?
+- Brian: Kevin! Hapa Nairobi, Kevin ni Kevo. = Kevin! Here in Nairobi, Kevin is Kevo.
+- me: Haha! Na mimi ni nani? = Haha! And who am I?
+- Brian: Wewe ni… Alexo! = You're… Alexo!
+- me: Sawa sawa. Nitakuja. Nibebe nini? = Alright. I'll come. What should I bring?
+- Brian: Leta soda. Tuko pamoja! = Bring soda. We're together!
+? Where are you? | At home | At Kevo's | In town
+? Who is Kevo? | Kevin | A new neighbour | Brian's brother
+? What should you bring? | Soda | Food | Music
+y: Niaje? = Hey, how's it going? > Poa! Uko aje? = Good! How are you?
+y: Unajua Sheng? = Do you know Sheng? > Kidogo tu. Ninajifunza. = Just a little. I'm learning.
+
+#29
+i: Short sentences keep you safe, but long ones make you interesting. Today you glue your sentences together with because, but, so, then and when, and learn to tell a story that people want to hear the end of.
+e: Nilipoamka, mvua ilikuwa inanyesha. = When I woke up, it was raining.
+e: Nilitaka kuja, lakini nilikuwa mgonjwa. = I wanted to come, but I was ill.
+e: Nilifika, nikala, nikalala. = I arrived, ate and went to sleep.
+e: Sina gari, kwa hivyo ninatembea. = I don't have a car, so I walk.
+e: Nilipokuwa mtoto, nilikaa kijijini. = When I was a child, I lived in a village.
+z: Put a "kumbe!" at the surprise. "Nilitafuta simu yangu kila mahali. Kumbe, ilikuwa mfukoni!" I looked everywhere for my phone. It turned out it was in my pocket!
+c: You tell Wanjiku about a very bad morning.
+- Wanjiku: Mbona umechoka hivyo? = Why are you so tired?
+- me: Haa! Hadithi ni ndefu. = Ha! It's a long story.
+- Wanjiku: Nina muda. Niambie. = I have time. Tell me.
+- me: Kwanza niliamka saa tatu, kwa hivyo nilichelewa. = First I woke up at nine, so I was late.
+- Wanjiku: Halafu? = And then?
+- me: Nilikimbia, nikapanda matatu. Lakini ilikuwa matatu ya Thika! = I ran and got on a matatu. But it was the Thika matatu!
+- Wanjiku: Mungu wangu! Ukafanya nini? = My goodness! And what did you do?
+- me: Nilishuka, nikatembea saa moja. Nilipofika, ofisi ilikuwa imefungwa. = I got off and walked for an hour. When I arrived, the office was closed.
+- Wanjiku: Kwa nini? = Why?
+- me: Kumbe leo ni Jumapili! = It turned out today is Sunday!
+? What was the first problem? | You woke up late | It was raining | You lost your phone
+? What was wrong with the matatu? | It was going to Thika | It broke down | It was full
+? Why was the office closed? | It was Sunday | You were too late | It had moved
+y: Niambie hadithi fupi kuhusu jana. = Tell me a short story about yesterday. > Jana nilienda mjini, lakini mvua ilinyesha, kwa hivyo nilirudi. = Yesterday I went to town, but it rained, so I came back.
+y: Ulipokuwa mtoto, ulikaa wapi? = When you were a child, where did you live? > Nilipokuwa mtoto, nilikaa mjini. = When I was a child, I lived in a city.
+
+#30
+i: You've reached the end of the first half. Today is one long, warm conversation with someone who has watched you learn. Say your lines from memory where you can. What you have now is a real foundation, and the second half turns it into fluency.
+e: Bado ninajifunza, lakini ninaelewa mengi. = I'm still learning, but I understand a lot.
+e: Watu huniita kwa jina langu. = People call me by my name.
+e: Ninahisi nyumbani hapa. = I feel at home here.
+e: Nikisahau neno, ninauliza. = If I forget a word, I ask.
+e: Asante kwa kunifundisha. = Thank you for teaching me.
+z: From here on, try to think of one Swahili sentence about whatever you're doing: "Ninaosha vyombo. Maji ni baridi." Talking to yourself is free practice with no audience.
+c: Wanjiku remembers your very first day.
+- Wanjiku: Unakumbuka siku ya kwanza? Ulijua maneno tisa tu! = Do you remember the first day? You only knew nine words!
+- me: Ndiyo! Niliogopa sana kuongea. = Yes! I was very scared to speak.
+- Wanjiku: Sasa huogopi? = And now you aren't scared?
+- me: Kidogo tu. Nikikosea, watu wananisaidia. = Only a little. If I make a mistake, people help me.
+- Wanjiku: Ni kweli. Na utaendelea kujifunza? = That's true. And will you carry on learning?
+- me: Bila shaka! Ninataka kusoma vitabu na kuelewa habari. = Of course! I want to read books and understand the news.
+- Wanjiku: Vizuri sana. Kila siku, kidogo kidogo. = Very good. Every day, little by little.
+- me: Haba na haba hujaza kibaba! = Little by little fills the measure!
+- Wanjiku: Aisee! Sasa unajua methali! = Wow! Now you know proverbs!
+? How many words did you know on the first day? | Nine | Ninety | None
+? What do you want to do next? | Read books and understand the news | Move to the coast | Teach English
+? What surprises Wanjiku? | You use a proverb | You cook dinner | You speak English
+y: Kiswahili chako kinaendeleaje? = How's your Swahili getting on? > Kinaendelea vizuri. Ninaelewa watu wengi. = It's going well. I understand a lot of people.
+y: Unataka kujifunza nini sasa? = What do you want to learn now? > Ninataka kuongea haraka na kusoma hadithi. = I want to speak fast and read stories.

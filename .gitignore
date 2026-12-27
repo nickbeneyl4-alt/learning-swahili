@@ -1,0 +1,12 @@
+sokoni-offline.html
+node_modules/
+__pycache__/
+shots/
+tools/audio/wav/
+tools/audio/wav2/
+tools/audio/mp3/
+tools/audio/tts/
+tools/audio/asr/
+tools/audio/asr3/
+tools/audio/*.json
+tools/audio/*.jsonl

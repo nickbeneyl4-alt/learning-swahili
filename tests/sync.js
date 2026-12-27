@@ -1,0 +1,21 @@
+const {chromium}=require('playwright');const S=process.argv[2];(async()=>{const b=await chromium.launch({args:['--autoplay-policy=no-user-gesture-required']});let store={};
+const stub=()=>{window.__calls=[];const R=[{sw:'Karibu customer! Unataka nini leo?',en:'Welcome! What do you want today?',fix:null,hint:{sw:'Nyanya ni pesa ngapi?',en:'How much are the tomatoes?'},done:false},{sw:'Nyanya tatu ni 50. Unataka ngapi?',en:'Three tomatoes are 50.',fix:{better:'Nataka nyanya.',why:'Use nataka for I want. <img src=x onerror=window.__xss=1>'},hint:{sw:'Nataka sita.',en:'I want six.'},done:false},{sw:'Asante, kwaheri!',en:'Thanks, bye!',fix:null,hint:null,done:true}];let n=0;
+ const sample=async()=>({text:''});sample.json=async(t)=>{__calls.push(t);if(n===1&&!window.__failed){window.__failed=1;throw{code:'upstream_error',message:'x'}}return R[Math.min(n++,2)]};
+ const ref={get:async()=>{const v=await window.__get();return{exists:!!v,data:()=>v,metadata:{fromCache:false}}},set:async v=>window.__set(v)};
+ window.claude={use:async k=>({sample,db:{doc:p=>{window.__path=p;return ref}},user:{id:async()=>'u1'}})[k]||null}};
+const mk=async(o)=>{const c=await b.newContext(o);await c.exposeFunction('__get',()=>store.v||null);await c.exposeFunction('__set',v=>{store.v=v});await c.addInitScript(stub);const p=await c.newPage();p.errs=[];p.on('pageerror',e=>p.errs.push(e.message));p.on('console',m=>['error','warning'].includes(m.type())&&p.errs.push(m.text()));await p.goto('http://localhost:8123/index.html');await p.waitForTimeout(500);return p};
+const p=await mk({viewport:{width:1280,height:900}});await p.screenshot({path:S+'/w1.png'});
+await p.evaluate(()=>location.hash='talk');await p.waitForTimeout(200);await p.click('#vl');await p.waitForFunction(()=>Voice.state==='ready'||Voice.state==='failed',null,{timeout:40000});console.log('voice',await p.evaluate(()=>Voice.state));
+await p.click('[data-d="5"]');await p.waitForSelector('.ln');await p.waitForFunction(()=>!/Thinking/.test($('#ls').textContent));
+await p.fill('#msg','mimi want nyanya');await p.press('#msg','Enter');await p.waitForSelector('#re');console.log('error shown:',await p.textContent('.note'));await p.click('#re');await p.waitForSelector('.fix');await p.click('[data-keep]');await p.click('#hb');await p.waitForTimeout(700);await p.screenshot({path:S+'/w2.png'});
+await p.fill('#msg','Nataka sita');await p.press('#msg','Enter');await p.waitForSelector('#ag');
+console.log('xss',await p.evaluate(()=>window.__xss),'calls',await p.evaluate(()=>__calls.map(t=>t.map(x=>x.role[0]).join(''))),'custom',await p.evaluate(()=>S.custom.length+' '+S.cards['c:Nataka nyanya.'].d+' '+today()));
+console.log('speaks',await p.evaluate(async()=>{const t=performance.now();const r=await speak('Nitakupa 1250 kwa maembe haya.',{voice:'F'});return [r,((performance.now()-t)/1000).toFixed(1)]}));
+await p.evaluate(()=>{S.done[0]={t:Date.now()};save()});await p.waitForTimeout(3200);console.log('path',await p.evaluate(()=>__path),'stored',!!store.v);
+const q=await mk({viewport:{width:400,height:860},colorScheme:'dark'});await q.waitForTimeout(400);console.log('device2',await q.evaluate(()=>[Object.keys(S.done),S.custom.length,Object.keys(S.cards).length]));await q.screenshot({path:S+'/k1.png'});
+await q.evaluate(()=>{S.done[1]={t:Date.now()};save()});await q.waitForTimeout(3200);await p.evaluate(()=>{S.done[2]={t:Date.now()};save()});await p.waitForTimeout(3200);console.log('merged on 1',await p.evaluate(()=>Object.keys(S.done)));
+// settings and wipe
+await q.reload();await q.waitForTimeout(500);await q.click('text=Your plan');await q.fill('#pf-leave','2027-01-27');await q.fill('#pf-name','Test');await q.click('text=Save');console.log(await q.evaluate(()=>[daysLeft(),gapCap()]),await q.evaluate(()=>$('.two section:nth-child(2) p').textContent));
+await q.click('text=Your plan');await q.click('summary');await q.click('#pf-wipe');await q.click('#pf-wipe');await q.waitForTimeout(3200);await p.evaluate(()=>save());await p.waitForTimeout(3200);console.log('after wipe',await p.evaluate(()=>[Object.keys(S.done).length,Object.keys(S.cards).length]));
+await q.evaluate(()=>location.hash='lesson-6');await q.waitForTimeout(400);await q.screenshot({path:S+'/k2.png'});
+console.log('errs',p.errs,q.errs);await b.close()})().catch(e=>{console.log('FAIL',e.message);process.exit(1)})
