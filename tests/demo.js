@@ -17,6 +17,6 @@ const U = process.argv[2] || "http://localhost:8123/index.html", D = process.arg
   await go("talk"); await p.click("#free"); await p.waitForTimeout(120); assert(/written example/.test(await text()));
   await go("review"); assert(!/Nothing here yet/.test(await text())); await shot("review");
   await go("today"); await p.click("#dz"); await p.waitForSelector("#ds"); assert(/Start here/.test(await text()));
-  const q = await b.newPage(); await q.goto(U); await q.waitForSelector("#big"); assert.equal(await q.$("#ds"), null, "the demo bar must not show in the real course");
+  const q = await b.newPage(); await q.goto(U); await q.waitForSelector("#big"); const pub = new URL(U).hostname.endsWith(".github.io"); assert.equal(!!await q.$("#ds"), pub, pub ? "the public page must show the demo bar" : "the demo bar must not show in the real course");
   assert.deepEqual(e, []); console.log("DEMO PASS"); await b.close();
 })().catch(e => { console.log("FAIL", e.message); process.exit(1); });

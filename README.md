@@ -2,6 +2,8 @@
 
 A day-by-day course in Kenyan Swahili, for a complete beginner. I started it because I'm moving to Kenya and wanted to be able to talk with people there, not only recite phrases.
 
+**[Try the demo](https://nickbeneyl4-alt.github.io/learning-swahili/)**. It runs in the browser with nothing to install. Conversations with Claude are shown as an example there.
+
 ![The first page: "Start here", with day 1 laid out in numbered steps](docs/start.png)
 
 | Always one next step | Grammar in plain words | Prices by ear |
