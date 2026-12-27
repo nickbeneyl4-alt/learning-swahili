@@ -191,18 +191,19 @@ function lookup(word) { const w = word.toLowerCase().replace(/[^a-z']/g, ""), L 
 
 // ---- saved state ----
 const KEY = "sokoni-1", today = () => dayNo();
-const blank = () => ({ epoch: 0, prefs: { name: "", leave: "", t: 0 }, start: today(), cards: {}, done: {}, part: {}, fav: {}, custom: [], log: {}, price: {}, read: {}, journal: {}, run: null, chat: null });
+const blank = () => ({ epoch: 0, prefs: { name: "", leave: "", t: 0 }, start: today(), cards: {}, done: {}, part: {}, fav: {}, custom: [], log: {}, price: {}, read: {}, journal: {}, games: {}, run: null, chat: null });
 let S = blank();
 try { S = { ...S, ...JSON.parse(localStorage.getItem(KEY) || "{}") }; } catch {}
 const loadCustom = () => S.custom.filter(c => !c.off).forEach(c => ITEMS["c:" + c.sw] = { id: "c:" + c.sw, sw: c.sw, en: c.en, note: c.note || "", alt: [], day: -1, kind: "c", ex: c.ex });
 loadCustom();
+const bestGames = (x = {}, y = {}) => { const o = { ...x }; for (const k in y) o[k] = o[k] ? { best: Math.max(o[k].best, y[k].best), n: Math.max(o[k].n, y[k].n), t: Math.max(o[k].t, y[k].t) } : y[k]; return o; };
 function merge(a, b) { // two devices: keep the newest of each thing
   if ((a.epoch || 0) !== (b.epoch || 0)) return (a.epoch || 0) > (b.epoch || 0) ? a : b;
   const newest = (x = {}, y = {}) => { const o = { ...x }; for (const k in y) if (!o[k] || (y[k].t || 0) > (o[k].t || 0)) o[k] = y[k]; return o; };
   const part = { ...a.part }; for (const k in b.part || {}) part[k] = { m: { ...part[k]?.m, ...b.part[k].m }, t: Math.max(part[k]?.t || 0, b.part[k].t || 0) };
-  const log = { ...a.log }; for (const k in b.log) { const p = log[k] || {}, q = b.log[k]; log[k] = { s: Math.max(p.s || 0, q.s || 0), r: Math.max(p.r || 0, q.r || 0), p: Math.max(p.p || 0, q.p || 0), c: Math.max(p.c || 0, q.c || 0), l: Math.max(p.l || 0, q.l || 0), w: Math.max(p.w || 0, q.w || 0), d: Math.max(p.d || 0, q.d || 0) }; }
+  const log = { ...a.log }; for (const k in b.log) { const p = log[k] || {}, q = b.log[k]; log[k] = { s: Math.max(p.s || 0, q.s || 0), r: Math.max(p.r || 0, q.r || 0), p: Math.max(p.p || 0, q.p || 0), c: Math.max(p.c || 0, q.c || 0), l: Math.max(p.l || 0, q.l || 0), w: Math.max(p.w || 0, q.w || 0), d: Math.max(p.d || 0, q.d || 0), g: Math.max(p.g || 0, q.g || 0) }; }
   return { ...blank(), ...a, start: Math.min(a.start, b.start), prefs: (b.prefs?.t || 0) > (a.prefs?.t || 0) ? b.prefs : a.prefs, cards: newest(a.cards, b.cards), done: newest(a.done, b.done), part, fav: newest(a.fav, b.fav), log,
-    custom: Object.values(newest(Object.fromEntries(a.custom.map(c => [c.sw, c])), Object.fromEntries(b.custom.map(c => [c.sw, c])))), price: newest(a.price, b.price), read: newest(a.read, b.read), journal: newest(a.journal, b.journal), run: (b.run?.t || 0) > (a.run?.t || 0) ? b.run : a.run, chat: a.chat };
+    custom: Object.values(newest(Object.fromEntries(a.custom.map(c => [c.sw, c])), Object.fromEntries(b.custom.map(c => [c.sw, c])))), price: newest(a.price, b.price), read: newest(a.read, b.read), journal: newest(a.journal, b.journal), games: bestGames(a.games, b.games), run: (b.run?.t || 0) > (a.run?.t || 0) ? b.run : a.run, chat: a.chat };
 }
 const Cloud = { ref: null, busy: false, again: false, timer: 0,
   async start(onChange) { try {

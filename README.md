@@ -10,10 +10,11 @@ A day-by-day course in Kenyan Swahili, for a complete beginner. I started it bec
 
 ## What it does
 
-- **A clear path:** 74 numbered days in eight stages. Each day is split into short steps, and one button always opens the next.
-- **Listening everywhere:** 5,480 recorded clips cover every phrase, word, conversation and story.
+- **A clear path:** 84 numbered days in nine stages. Each day is split into short steps, and one button always opens the next.
+- **Listening everywhere:** 6,334 recorded clips cover every phrase, word, conversation and story.
 - **Spaced reviews:** each card comes back just before it's likely to be forgotten.
 - **Speaking practice:** Claude plays a neighbour, a friend or a seller, at the learner's level, and corrects mistakes.
+- **Word games:** a vocabulary quiz, matching pairs, sorting, putting words and conversations in order, spelling and odd one out. Each round ends with the words you missed, and one tap adds them to your reviews.
 - **Drills:** prices by ear, dictation, verb building, noun agreement and the Swahili clock.
 
 ## How it works
@@ -23,9 +24,9 @@ It is plain HTML, CSS and JavaScript, with no framework and no build step for th
 - **Reviews** (`js/lib.js`): a spaced-repetition scheduler. The gap before a card returns grows or shrinks with how well it was remembered.
 - **Speech scoring** (`js/lib.js`): lines up what the browser heard with the target sentence, word by word, and tolerates small spelling differences.
 - **Progress on several devices** (`js/core.js`): two copies are merged, so work done offline on one device isn't overwritten by another.
-- **Audio** (`audio/`, `tools/audio/`): sentences are generated with a Swahili voice, then checked by a speech recogniser. Weak ones are recorded again. Clips are packed into 129 files, and the app cuts out each one by its position.
+- **Audio** (`audio/`, `tools/audio/`): sentences are generated with a Swahili voice, then checked by a speech recogniser. Weak ones are recorded again. Clips are packed into 149 files, and the app cuts out each one by its position.
 - **Voice in the browser** (`voice/`): the same voice model runs on the device with ONNX Runtime Web, so new sentences can be spoken too.
-- **Tests** (`tests/`): cover the logic, the content, the audio files, every lesson page at phone width, sync between two devices and the offline copy.
+- **Tests** (`tests/`): cover the logic, the content, the audio files, every lesson page at phone width, every button, every word game played to the end, sync between two devices and the offline copy.
 
 ## How it was made
 
@@ -53,8 +54,8 @@ python3 tools/build-offline.py
 
 | Folder | What it holds |
 | --- | --- |
-| `src/` | The text of the 14 beginner lessons and the longer parts of every lesson. Edit here, then run `python3 src/build.py` to remake `js/basics.js`. |
-| `js/` | Lessons (`content.js`, `level2a.js`, `level2b.js`, `basics.js`), words, stories, and the app (`app.js`, `core.js`, `lib.js`). |
+| `src/` | The text of 24 lessons (14 for beginners, 10 advanced) and the longer parts of every lesson. Edit here, then run `python3 src/build.py` to remake `js/basics.js`. |
+| `js/` | Lessons (`content.js`, `level2a.js`, `level2b.js`, `basics.js`), words, stories, the word games (`games.js`) and the app (`app.js`, `core.js`, `lib.js`). |
 | `css/` | The look. |
 | `audio/` | All recordings, one pack per lesson or word set. `index.js` says where each sentence sits. |
 | `voice/` | A Swahili voice that runs in the browser and can say any sentence. |

@@ -905,6 +905,222 @@ ole wako|woe to you|Ole wako ukichelewa!|You'll be in trouble if you're late!
 jamani|oh dear, folks|Jamani, nisaidieni!|Folks, help me!
 labda|maybe|Labda mvua itanyesha.|Maybe it will rain.
 hasha|certainly not|Hasha! Sijasema hivyo.|Certainly not! I didn't say that.||Formal or playful.
+
+#family2|Family, near and far
+mzazi|parent|Kila mzazi anajua hilo.|Every parent knows that.|wazazi
+mlezi|guardian, the person who raises you|Shangazi ni mlezi wangu.|My aunt is my guardian.|walezi
+mtoto mchanga|baby|Mtoto mchanga amelala.|The baby is asleep.|watoto wachanga
+kifungua mimba|firstborn|Dada yangu ndiye kifungua mimba.|My sister is the firstborn.|vifungua mimba
+kitinda mimba|lastborn|Kitinda mimba hupendwa sana.|The lastborn is much loved.|vitinda mimba
+mapacha|twins|Wana mapacha wawili.|They have a pair of twins.
+shemeji|brother-in-law or sister-in-law|Shemeji yangu anatoka Meru.|My brother-in-law comes from Meru.|mashemeji
+mama mkwe|mother-in-law|Mama mkwe wangu ni mpole.|My mother-in-law is gentle.
+baba mkwe|father-in-law|Baba mkwe alinikaribisha vizuri.|My father-in-law welcomed me well.
+ukoo|clan, wider family|Ukoo wetu ni mkubwa.|Our clan is big.|koo
+jamaa|relative; guy|Jamaa zangu wanakaa Nakuru.|My relatives live in Nakuru.||In casual talk it also just means guy.
+yatima|orphan|Walimlea mtoto yatima.|They raised an orphan.|mayatima
+mjane|widow|Mjane huyo ana duka.|That widow has a shop.|wajane
+utoto|childhood|Nakumbuka utoto wangu.|I remember my childhood.
+ujana|youth|Alisafiri sana katika ujana wake.|He travelled a lot in his youth.
+uzee|old age|Uzee una hekima yake.|Old age has its wisdom.
+mtundu|naughty, mischievous person|Mtoto huyu ni mtundu.|This child is naughty.|watundu
+kulea|to raise a child|Ni kazi kubwa kulea watoto.|It's a big job to raise children.
+kufanana|to look alike|Wewe na dada yako mnafanana.|You and your sister look alike.
+
+#adverbs|How, how often, luckily
+haraka|fast, quickly|Unaongea haraka sana.|You speak very fast.
+taratibu|gently, without rushing|Funga mlango taratibu.|Close the door gently.
+vizuri|well|Nimelala vizuri.|I slept well.
+vibaya|badly|Aliandika vibaya.|He wrote badly.
+ghafla|suddenly|Gari lilisimama ghafla.|The car stopped suddenly.
+kwa makini|carefully, attentively|Soma mkataba kwa makini.|Read the contract carefully.
+kwa sauti|aloud|Alisoma barua kwa sauti.|She read the letter aloud.
+mara nyingi|often|Mara nyingi tunakula pamoja.|We often eat together.
+mara chache|rarely|Mimi hula nyama mara chache.|I rarely eat meat.
+wakati mwingine|sometimes|Wakati mwingine stima hupotea.|Sometimes the power goes out.
+hatimaye|finally, at last|Hatimaye mvua imeanza.|At last the rain has started.
+mwanzoni|at first|Mwanzoni sikuelewa.|At first I didn't understand.
+mwishowe|in the end|Mwishowe tulikubaliana.|In the end we agreed.
+kwa bahati nzuri|luckily|Kwa bahati nzuri, nina mwavuli.|Luckily, I have an umbrella.
+kwa bahati mbaya|unfortunately|Kwa bahati mbaya, siwezi kuja.|Unfortunately, I can't come.
+kwa kawaida|normally|Kwa kawaida ninaamka saa kumi na mbili.|Normally I wake up at six.||Saa kumi na mbili is six o'clock.
+karibu kila siku|almost every day|Tunaongea karibu kila siku.|We talk almost every day.
+moja kwa moja|straight, directly|Nenda moja kwa moja.|Go straight on.
+kimya kimya|quietly, without a word|Aliondoka kimya kimya.|He left without a word.
+
+#people2|What people are like
+mcheshi|funny person|Kaka yako ni mcheshi.|Your brother is funny.|wacheshi
+mkimya|quiet person|Mbona wewe ni mkimya leo?|Why are you so quiet today?|wakimya
+mchapakazi|hard worker|Mama Achieng ni mchapakazi.|Mama Achieng is a hard worker.|wachapakazi
+mnyenyekevu|humble person|Ni tajiri lakini ni mnyenyekevu.|He's rich but humble.|wanyenyekevu
+mbinafsi|selfish person|Usiwe mbinafsi.|Don't be selfish.|wabinafsi
+mwoga|timid person, coward|Mimi ni mwoga wa nyoka.|I'm scared of snakes.|waoga
+jasiri|brave|Wewe ni jasiri!|You're brave!
+msahaulifu|forgetful person|Babu amekuwa msahaulifu.|Grandfather has become forgetful.|wasahaulifu
+mdadisi|curious person|Mtoto mdadisi hujifunza haraka.|A curious child learns fast.|wadadisi
+mwenye busara|wise person|Muulize mtu mwenye busara.|Ask a wise person.|wenye busara
+mwenye subira|patient person|Mwalimu wangu ni mwenye subira.|My teacher is patient.|wenye subira
+mwenye kiburi|proud, arrogant person|Hakuna anayependa mtu mwenye kiburi.|Nobody likes an arrogant person.|wenye kiburi
+mwenye furaha|happy person|Leo mimi ni mtu mwenye furaha.|Today I'm a happy person.|wenye furaha
+mpweke|lonely person|Alijisikia mpweke mjini.|She felt lonely in the city.|wapweke
+busara|wisdom, good sense|Maneno yake yana busara.|There's wisdom in his words.
+kiburi|pride, arrogance|Kiburi si uungwana.|Pride isn't good manners.
+ukarimu|generosity, hospitality|Asante kwa ukarimu wako.|Thank you for your hospitality.
+ucheshi|sense of humour|Napenda ucheshi wake.|I like his sense of humour.
+kujiamini|to be confident|Jiamini, unaweza!|Be confident, you can do it!
+
+#think|Thinking it through
+kudhani|to suppose, to think|Nilidhani umelala.|I thought you were asleep.
+kuelewa|to understand|Sasa ninaelewa.|Now I understand.
+kugundua|to discover, to realise|Tuligundua njia mpya.|We discovered a new way.
+kutambua|to recognise|Sikukutambua!|I didn't recognise you!
+kutarajia|to expect|Ninatarajia wageni leo.|I'm expecting guests today.
+kutegemea|to depend on, to rely on|Unaweza kunitegemea.|You can rely on me.
+kupendelea|to prefer|Unapendelea rangi gani?|Which colour do you prefer?
+kupendekeza|to suggest, to recommend|Daktari alipendekeza kupumzika.|The doctor recommended resting.
+kulinganisha|to compare|Linganisha bei kwanza.|Compare the prices first.
+kujadili|to discuss|Tulijadili bei.|We discussed the price.
+kubishana|to argue|Hatutaki kubishana.|We don't want to argue.
+kuthamini|to value|Ninathamini urafiki wetu.|I value our friendship.
+kuchukia|to hate|Ninachukia kuchelewa.|I hate being late.
+kukiri|to admit|Alikiri kosa lake.|He admitted his mistake.
+kushuku|to suspect|Ninashuku kuna tatizo.|I suspect there's a problem.
+kukisia|to guess|Kisia umri wangu!|Guess my age!
+kusisitiza|to insist, to stress|Alisisitiza kulipa.|She insisted on paying.
+kuzingatia|to pay attention to, to keep in mind|Zingatia afya yako.|Pay attention to your health.
+shaka|doubt|Sina shaka.|I have no doubt.
+akili|mind, intelligence|Tumia akili yako.|Use your head.
+
+#dishes|Dishes and drinks
+pilau|spiced rice with meat|Pilau hupikwa kwa viungo vingi.|Pilau is cooked with many spices.
+biriani|biryani|Biriani ni maarufu Mombasa.|Biryani is popular in Mombasa.
+wali wa nazi|coconut rice|Wali wa nazi una harufu nzuri.|Coconut rice smells good.
+mukimo|mashed potato, maize and greens|Mukimo ni chakula cha Wakikuyu.|Mukimo is a Kikuyu dish.
+matoke|cooked green bananas|Tulikula matoke na nyama.|We ate matoke with meat.
+omena|small dried lake fish|Omena hutoka Ziwa Victoria.|Omena comes from Lake Victoria.
+samosa|samosa|Nipe samosa mbili za nyama.|Give me two meat samosas.|samosa|Standard Swahili says sambusa.
+supu|soup|Supu hii ni moto.|This soup is hot.
+saladi|salad|Nitaanza na saladi.|I'll start with a salad.
+soseji|sausage|Watoto wanapenda soseji.|The children like sausages.
+siagi|butter|Paka siagi kwenye mkate.|Spread butter on the bread.
+jibini|cheese|Jibini ni ghali hapa.|Cheese is expensive here.
+maziwa ya mgando|curdled milk|Maziwa ya mgando ni mazuri kwa ugali.|Curdled milk is good with ugali.||In Kenyan shops look for the English label "mala".
+uji|thin porridge|Uji wa asubuhi una sukari.|The morning porridge has sugar in it.
+keki|cake|Nani alioka keki hii?|Who baked this cake?
+soda|soft drink|Nipe soda baridi.|Give me a cold soda.
+tambi|spaghetti, noodles|Leo tunapika tambi.|Today we're cooking spaghetti.
+kitoweo|what you eat with ugali or rice|Kitoweo cha leo ni samaki.|Today it's fish with the ugali.|vitoweo
+kitafunio|snack, a bite with tea|Kuna kitafunio chochote?|Is there anything to snack on?|vitafunio
+kushiba|to be full, to have eaten enough|Kula mpaka ushibe.|Eat until you're full.
+
+#jobs2|Jobs people do
+seremala|carpenter|Seremala anatengeneza meza.|The carpenter is making a table.|maseremala
+mwashi|mason, bricklayer|Mwashi anajenga ukuta.|The mason is building a wall.|waashi
+mshonaji|tailor|Mshonaji alipunguza suruali yangu.|The tailor took in my trousers.|washonaji
+mfamasia|pharmacist|Muulize mfamasia kuhusu dawa.|Ask the pharmacist about the medicine.|wafamasia
+mhudumu|waiter, attendant|Mhudumu, tuletee maji.|Waiter, bring us water.|wahudumu
+mwanahabari|journalist|Mwanahabari aliuliza maswali magumu.|The journalist asked hard questions.|wanahabari
+mwanamuziki|musician|Yeye ni mwanamuziki maarufu.|He's a famous musician.|wanamuziki
+msanii|artist|Msanii alichora ukutani.|The artist painted on the wall.|wasanii
+mwanasayansi|scientist|Mwanasayansi huyu ni Mkenya.|This scientist is Kenyan.|wanasayansi
+mwanasiasa|politician|Mwanasiasa aliahidi barabara mpya.|The politician promised a new road.|wanasiasa
+mwanajeshi|soldier|Kaka yake ni mwanajeshi.|Her brother is a soldier.|wanajeshi
+rubani|pilot|Rubani alitusalimia.|The pilot greeted us.|marubani
+mhasibu|accountant|Tunatafuta mhasibu mzuri.|We're looking for a good accountant.|wahasibu
+mkurugenzi|director|Mkurugenzi yuko kwenye mkutano.|The director is in a meeting.|wakurugenzi
+katibu|secretary|Mpe katibu barua hii.|Give the secretary this letter.|makatibu
+yaya|nanny, house help|Yaya anacheza na mtoto.|The nanny is playing with the child.|yaya|Say it with respect. Many people prefer "dada wa kazi" or "house manager".
+mwalimu mkuu|head teacher|Mwalimu mkuu anajua kila mtoto.|The head teacher knows every child.|walimu wakuu
+mchuuzi|street seller, hawker|Mchuuzi anauza soksi.|The hawker is selling socks.|wachuuzi
+taaluma|profession|Taaluma yako ni ipi?|What's your profession?
+kazi ya mikono|manual work|Napenda kazi ya mikono.|I like working with my hands.
+
+#measure|Size, distance and shape
+urefu|length, height|Urefu wa kamba ni mita tatu.|The rope is three metres long.
+upana|width|Pima upana wa mlango.|Measure the width of the door.
+uzito|weight|Uzito wangu umepungua.|My weight has gone down.
+umbali|distance|Umbali si tatizo.|The distance isn't a problem.
+kina|depth|Kina cha maji ni mita mbili.|The water is two metres deep.
+kasi|speed|Punguza kasi!|Slow down!
+ukubwa|size|Viatu vya ukubwa gani?|What size shoes?
+mita|metre|Ni mita mia moja kutoka hapa.|It's a hundred metres from here.
+kilomita|kilometre|Tulitembea kilomita kumi.|We walked ten kilometres.
+sentimita|centimetre|Kata sentimita mbili tu.|Cut just two centimetres.
+lita|litre|Nipe lita moja ya maziwa.|Give me a litre of milk.
+duara|circle|Chora duara.|Draw a circle.|duara
+mraba|square|Chumba ni cha mraba.|The room is square.|miraba
+pembetatu|triangle|Samosa ina umbo la pembetatu.|A samosa has the shape of a triangle.|pembetatu
+umbo|shape|Umbo lake ni la ajabu.|It has a strange shape.|maumbo
+mstari|line|Simama kwenye mstari.|Stand in line.|mistari
+nusu saa|half an hour|Nitafika baada ya nusu saa.|I'll arrive in half an hour.
+mara mbili|twice, two times|Soma mara mbili.|Read it twice.
+kuzidi|to exceed, to be more than|Bei haizidi mia tano.|The price isn't more than five hundred.
+kupungua uzito|to lose weight|Nataka kupungua uzito kidogo.|I want to lose a little weight.
+
+#care|Bathroom, salon and barber
+mswaki|toothbrush|Nimesahau mswaki wangu.|I've forgotten my toothbrush.|miswaki
+dawa ya meno|toothpaste|Dawa ya meno imeisha.|The toothpaste is finished.||Literally medicine for teeth.
+taulo|towel|Taulo hii ni safi.|This towel is clean.|taulo
+karatasi ya choo|toilet paper|Hakuna karatasi ya choo.|There's no toilet paper.
+wembe|razor blade|Wembe huu ni mkali.|This razor is sharp.|nyembe
+kitana|comb|Niazime kitana chako.|Lend me your comb.|vitana
+marashi|perfume|Marashi yako yananukia vizuri.|Your perfume smells nice.
+mafuta ya kujipaka|body lotion, body oil|Ninahitaji mafuta ya kujipaka.|I need body lotion.
+pedi|sanitary pads|Pedi ziko wapi?|Where are the pads?
+nepi|nappy, diaper|Mtoto anahitaji nepi mpya.|The baby needs a new nappy.
+ndevu|beard|Ndevu zako ni ndefu.|Your beard is long.
+mtindo|style|Mtindo huu ni mpya.|This style is new.|mitindo
+kunyoa|to shave|Baba ananyoa ndevu.|Dad is shaving his beard.
+kusuka|to braid, to weave|Dada yangu anajua kusuka nywele.|My sister knows how to braid hair.
+kuchana|to comb|Chana nywele zako.|Comb your hair.
+kunawa|to wash your hands or face|Nawa mikono kabla ya kula.|Wash your hands before eating.
+kujipaka|to put on your skin, to apply|Jipaka mafuta baada ya kuoga.|Put lotion on after bathing.
+kupendeza|to look nice|Nguo hii inapendeza.|This dress looks nice.
+kunukia|to smell good|Chakula kinanukia!|The food smells good!
+kunuka|to smell bad|Samaki huyu ananuka.|This fish smells bad.||One letter from kunukia, and the opposite.
+
+#goals|Plans, goals and getting there
+lengo|goal|Tuna lengo moja.|We have one goal.|malengo
+mpango|plan|Mpango wetu umebadilika.|Our plan has changed.|mipango
+ndoto|dream|Nilikuwa na ndoto ya ajabu.|I had a strange dream.
+tumaini|hope|Bado kuna tumaini.|There's still hope.|matumaini
+changamoto|challenge|Kila kazi ina changamoto.|Every job has challenges.
+ratiba|timetable, schedule|Ratiba ya leo imejaa.|Today's schedule is full.
+miadi|appointment|Nina miadi na daktari.|I have an appointment with the doctor.
+jukumu|responsibility|Ni jukumu langu.|It's my responsibility.|majukumu
+hatua|step|Chukua hatua ya kwanza.|Take the first step.
+juhudi|effort|Juhudi zako zinaonekana.|Your effort shows.
+matokeo|results|Matokeo yatatoka kesho.|The results will be out tomorrow.
+mafanikio|success|Ninakutakia mafanikio.|I wish you success.
+maendeleo|progress, development|Kijiji chetu kina maendeleo.|Our village is making progress.
+uamuzi|decision|Ulikuwa uamuzi mgumu.|It was a hard decision.|maamuzi
+kufanikiwa|to succeed|Utafanikiwa ukijaribu tena.|You'll succeed if you try again.
+kujitahidi|to try hard|Alijitahidi sana.|She tried very hard.
+kutumaini|to hope|Ninatumaini mvua haitanyesha.|I hope it won't rain.
+kuanzisha|to start, to set up|Walianzisha shule ndogo.|They started a small school.
+kutimiza|to fulfil, to achieve|Ametimiza ahadi yake.|He's kept his promise.
+kuahirisha|to postpone|Tuahirishe safari.|Let's postpone the trip.
+
+#talkabout|Things people talk about
+mada|topic|Tubadilishe mada.|Let's change the subject.|mada
+gumzo|chat|Tulikuwa na gumzo zuri.|We had a good chat.|magumzo
+uvumi|rumour|Huo ni uvumi tu.|That's just a rumour.
+siri|secret|Usimwambie mtu, ni siri.|Don't tell anyone, it's a secret.
+utani|joking, teasing|Huo ulikuwa utani tu.|That was only a joke.
+mandhari|scenery|Mandhari hapa ni ya kuvutia.|The scenery here is attractive.
+kumbukumbu|memory|Nina kumbukumbu nzuri za Lamu.|I have good memories of Lamu.
+tukio|event, incident|Tukio hilo lilinishangaza.|That event surprised me.|matukio
+sifa|praise; quality|Uvumilivu ni sifa nzuri.|Patience is a good quality.
+kizazi|generation|Kizazi kipya kinapenda simu.|The new generation loves phones.|vizazi
+mila|traditions, customs|Kila kabila lina mila zake.|Every tribe has its customs.
+desturi|custom, habit|Ni desturi yetu kusalimiana.|It's our custom to greet each other.
+mtazamo|point of view|Nina mtazamo tofauti.|I have a different point of view.|mitazamo
+ndoto za utotoni|childhood dreams|Bado nina ndoto za utotoni.|I still have my childhood dreams.
+kuvutia|to attract, to be interesting|Hadithi yako inavutia.|Your story is interesting.
+kuchosha|to be tiring, to be boring|Filamu hiyo inachosha.|That film is boring.
+kusengenya|to gossip about someone|Si vizuri kusengenya watu.|It isn't good to gossip about people.
+kukumbusha|to remind|Nikumbushe kesho.|Remind me tomorrow.
+kunyamaza|to go quiet|Watoto walinyamaza.|The children went quiet.
 `;
 // Turn the text into SETS rows: [Swahili, English, note, plural, example, example in English]
 const LESSON_SETS = Object.keys(SETS);

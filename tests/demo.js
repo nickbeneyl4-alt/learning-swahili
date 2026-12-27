@@ -8,7 +8,7 @@ const U = process.argv[2] || "http://localhost:8123/index.html", D = process.arg
   const shot = n => D && p.screenshot({ path: `${D}/demo_${n}.png` }), wide = () => p.evaluate(() => document.documentElement.scrollWidth > innerWidth), text = () => p.innerText("#main");
   const go = async h => { await p.evaluate(h => { location.hash = h; }, h); await p.waitForTimeout(120); };
   await p.goto(U + "?demo"); await p.waitForSelector("#ds"); await shot("start"); assert(!await wide());
-  await p.click("#ds"); await p.waitForSelector("#dz"); const t = await text(); assert(/Day 25/.test(t) && /24\s*of 74/.test(t) && /waiting/.test(t), t.slice(0, 900)); await shot("day25");
+  await p.click("#ds"); await p.waitForSelector("#dz"); const t = await text(); assert(/Day 25/.test(t) && /24\s*of 84/.test(t) && /waiting/.test(t), t.slice(0, 900)); await shot("day25");
   await p.reload(); await p.waitForSelector("#dz");
   await p.click("text=See an example conversation"); await p.waitForSelector("[data-dp]"); assert(!await wide()); await shot("chat");
   assert.deepEqual(await p.evaluate(() => DEMO_CHAT.filter(x => x.sw && !clipFor(x.sw, "F")).map(x => x.sw)), []);

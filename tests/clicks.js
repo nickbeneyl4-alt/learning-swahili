@@ -15,7 +15,7 @@ const U = "http://localhost:8123/index.html";
   const seed = () => p.evaluate(() => { S = { ...blank(), epoch: Date.now() }; ORDER.slice(0, 30).forEach((j, i) => { S.done[j] = { t: Date.now() - (31 - i) * 864e5 }; DAYS[j].p.slice(0, 5).forEach((x, k) => S.cards["p:" + x[0]] = { i: 3, e: 2.3, n: 2, x: 0, d: today() - (k ? -k : 0), t: Date.now() - 2 * 864e5 }); }); S.custom = []; stopSound(); document.querySelectorAll("dialog[open]").forEach(d => d.close()); });
   const sel = "button, a[href], summary, select, [role=button], input[type=checkbox], input[type=radio]";
   const list = () => p.evaluate(s => [...document.querySelectorAll(s)].filter(x => x.offsetParent && !x.disabled).map((x, i) => (x.getAttribute("aria-label") || x.innerText || x.tagName).trim().replace(/\s+/g, " ").slice(0, 50)), sel);
-  let pages = await p.evaluate(() => ["today", "learn-lessons", "learn-words", "learn-stories", "learn-mine", "review", "talk", "write", "phrasebook", "drills",
+  let pages = await p.evaluate(() => ["today", "learn-lessons", "learn-words", "learn-stories", "learn-mine", "learn-other", "review", "talk", "write", "phrasebook", "drills",
     ...(window.PRACTICE ? Object.keys(PRACTICE) : ["price", "dict", "free", "verb", "agr", "clock", "sound"]).map(x => "drills-" + x), ...STORIES.map(s => "story-" + s.id), ...Object.keys(SETS).map(k => "words-" + k),
     ...ORDER.map(j => "lesson-" + (j + 1)), ...[0, 5, 20, 40, 73].map(i => ORDER[i]).flatMap(j => ["phrases", "words", "how", "talk", "more", "you"].filter(k => k !== "words" || DAYS[j].w?.length).map(k => `lesson-${j + 1}-${k}`)), "chat-3"]);
   pages = pages.filter((_, i) => i % parts === part);

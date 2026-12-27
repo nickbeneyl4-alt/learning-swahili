@@ -1,0 +1,537 @@
+#75|When I was a child
+g: Talk about your childhood and what you used to do.
+w: family2
+k: Mtoto wa nyoka ni nyoka = The child of a snake is a snake
+p: Nilizaliwa katika mji mdogo. = I was born in a small town.
+p: Nilipokuwa mtoto, tulikaa kijijini. = When I was a child, we lived in a village.
+p: Nilikuwa nikicheza nje kila siku. = I used to play outside every day. | nilikuwa + -ki-: a habit in the past.
+p: Tulikuwa tukienda shule kwa miguu. = We used to walk to school. | kwa miguu: on foot
+p: Wazazi wangu walikuwa wakali. = My parents were strict.
+p: Mimi ndiye kifungua mimba. = I'm the firstborn. | Literally the one who opened the womb. Kenyans ask this a lot.
+p: Mdogo wangu alikuwa mtundu. = My younger brother or sister was naughty. | mdogo wangu: my younger sibling
+p: Nani alikulea? = Who raised you?
+p: Nililelewa na nyanya yangu. = I was raised by my grandmother. | Kenyans say nyanya for grandmother. Bibi is common in Tanzania.
+p: Mambo yalikuwa tofauti siku hizo. = Things were different in those days.
+h: Used to: nilikuwa ni-ki-
+b: One past event is <b>-li-</b>: <i>nilicheza</i>, I played. For something you did again and again, use two verbs.<br><br><i>nilikuwa ni<b>ki</b>cheza</i>, I used to play<br><i>ulikuwa u<b>ki</b>cheza</i>, you used to play<br><i>alikuwa a<b>ki</b>cheza</i>, he or she used to play<br><i>tulikuwa tu<b>ki</b>cheza</i>, we used to play<br><i>walikuwa wa<b>ki</b>cheza</i>, they used to play<br><br>Both verbs carry the person, so say it twice: <i><b>ni</b>likuwa <b>ni</b>kicheza</i>.<br><br><b>When I was</b> is one word: <i>nili<b>po</b>kuwa mtoto</i>. The same -po- gives <i>nilipokuwa shuleni</i>, when I was at school.
+d: Nilikuwa nikisoma sana. = I used to read a lot. (kusoma)
+d: Tulikuwa tukikaa Mombasa. = We used to live in Mombasa. (kukaa) | Tulikuwa tukiishi Mombasa.
+d: Alikuwa akinipikia chai. = She used to make me tea. (kunipikia)
+d: Nilipokuwa shuleni, nilipenda michezo. = When I was at school, I liked sports.
+d: Walikuwa wakicheza nje. = They used to play outside.
+s: Mzee Kamau is looking at old photos and wants to hear about your childhood.
+- Mzee Kamau: Hii ni picha yangu ya zamani. = This is an old photo of me.
+- me: Kumbe! Ulikuwa na miaka mingapi? = Really! How old were you?
+- Mzee Kamau: Kumi. Nilikuwa nikichunga mbuzi. = Ten. I used to look after goats.
+- me: Mimi nilikuwa nikicheza mpira tu. = I just used to play football.
+- Mzee Kamau: Haha! Ulilelewa mjini? = Haha! Were you raised in town?
+- me: Ndiyo, lakini nyanya yangu alikaa kijijini. = Yes, but my grandmother lived in a village.
+- Mzee Kamau: Basi unajua maisha ya kijijini. = Then you know village life.
+- me: Kidogo tu! = Only a little!
+m: Mzee Kamau, an old neighbour who loves stories about the past :: Tell him about your childhood: where you lived, what you used to do and who raised you. Ask him two questions about his.
+i: Childhood is where small talk turns into friendship, and nearly everyone enjoys the subject. Today you learn to say what you used to do, not just what you did once. The pattern is two short verbs side by side, and you already know both halves.
+e: Nilikuwa nikiogopa mbwa. = I used to be afraid of dogs.
+e: Mama alikuwa akituimbia. = Mum used to sing to us.
+e: Tulikuwa tukiamka mapema sana. = We used to wake up very early.
+e: Ulikuwa ukipenda somo gani? = Which subject did you use to like?
+e: Nilipokuwa mdogo, nilitaka kuwa rubani. = When I was little, I wanted to be a pilot.
+z: Don't use this for one single event. "I went to Mombasa last year" is just "nilienda Mombasa mwaka jana".
+c: Njeri asks what you were like as a child.
+- Njeri: Ulikuwa mtoto wa aina gani? = What kind of child were you?
+- me: Nilikuwa mtundu kidogo! = I was a bit naughty!
+- Njeri: Wewe? Siamini! Ulikuwa ukifanya nini? = You? I don't believe it! What did you use to do?
+- me: Nilikuwa nikipanda miti na kuanguka. = I used to climb trees and fall.
+- Njeri: Haha! Wazazi wako walisema nini? = Haha! What did your parents say?
+- me: Mama alikuwa akicheka, lakini baba alikuwa akikasirika. = Mum used to laugh, but Dad used to get angry.
+- Njeri: Una ndugu wangapi? = How many brothers and sisters do you have?
+- me: Wawili. Mimi ndiye kitinda mimba. = Two. I'm the lastborn.
+- Njeri: Ndiyo maana ulikuwa mtundu! = That's why you were naughty!
+? What did you use to do? | Climb trees and fall | Look after goats | Sing at home
+? Who used to get angry? | Dad | Mum | Njeri
+? Where do you come among your siblings? | The lastborn | The firstborn | The only child
+y: Ulipokuwa mtoto, ulikuwa ukipenda kufanya nini? = When you were a child, what did you use to like doing? > Nilikuwa nikipenda kucheza nje na marafiki zangu. = I used to like playing outside with my friends.
+y: Nani alikulea, na wapi? = Who raised you, and where? > Nililelewa na wazazi wangu, katika mji mdogo. = I was raised by my parents, in a small town.
+
+#76|How you do it
+g: Say how something is done: fast, carefully, often, by chance.
+w: adverbs
+k: Mbio za sakafuni huishia ukingoni = A race across the floor ends at the edge
+p: Tafadhali endesha polepole. = Please drive slowly.
+p: Fanya haraka, tumechelewa! = Hurry up, we're late! | Literally do quickly.
+p: Nisikilize kwa makini. = Listen to me carefully. | kwa + a noun says how: with care.
+p: Alifika ghafla. = He arrived suddenly. | Or she.
+p: Mimi huja hapa mara nyingi. = I come here often. | mara nyingi: many times
+p: Wakati mwingine nakosea. = Sometimes I make mistakes.
+p: Kwa bahati nzuri, nilipata nafasi. = Luckily, I got a seat. | nafasi: space, a chance
+p: Kwa bahati mbaya, duka limefungwa. = Unfortunately, the shop is closed.
+p: Hatimaye tumefika! = We've arrived at last!
+p: Unaongea vizuri sana! = You speak very well!
+h: Four ways to say how
+b: English adds -ly. Swahili has four small tools.<br><br><b>1. Ready-made words</b> after the verb: <i>haraka</i>, fast. <i>polepole</i>, slowly. <i>ghafla</i>, suddenly.<br><br><b>2. vi- on a describing word:</b> <i>-zuri</i> becomes <i><b>vi</b>zuri</i>, well. <i>-baya</i> becomes <i><b>vi</b>baya</i>, badly.<br><br><b>3. kwa and a noun:</b> <i>kwa makini</i>, carefully. <i>kwa furaha</i>, happily. <i>kwa sauti</i>, aloud.<br><br><b>4. mara, times:</b> <i>mara moja</i>, once or at once. <i>mara mbili</i>, twice. <i>mara nyingi</i>, often. <i>mara chache</i>, rarely.<br><br>How comes after the verb. Words that colour the whole sentence, like <i>kwa bahati nzuri</i>, usually go first.
+d: Anaendesha vibaya. = He drives badly. (kuendesha)
+d: Soma kwa sauti. = Read aloud.
+d: Nimejaribu mara mbili. = I've tried twice.
+d: Walitusaidia kwa furaha. = They helped us happily.
+d: Tembea polepole. = Walk slowly. | Tembea pole pole.
+s: You're on the back of a boda boda, and the rider is in a hurry.
+- me: Samahani, endesha polepole! = Excuse me, drive slowly!
+- Rider: Usijali, ninaendesha vizuri! = Don't worry, I'm driving well!
+- me: Ndiyo, lakini unaendesha haraka sana. = Yes, but you're driving very fast.
+- Rider: Sawa, nitaenda taratibu. = OK, I'll go gently.
+- me: Asante. Wewe hupita hapa mara nyingi? = Thank you. Do you come this way often?
+- Rider: Kila siku. Ninaijua njia hii vizuri. = Every day. I know this road well.
+- me: Vizuri. Sasa ninajisikia salama. = Good. Now I feel safe.
+m: a boda boda rider who drives too fast but means well :: Ask him politely to slow down and be careful, ask how often he drives this road, and thank him for driving well at the end.
+i: You can say what happened. Now add how: quickly, carefully, luckily, at last. These small words do a lot of work, because one of them can turn a flat sentence into a story. They don't change with the person or the time, so just learn them and drop them in.
+e: Tafadhali ongea kwa sauti ya chini. = Please speak quietly.
+e: Mvua ilianza ghafla. = The rain started suddenly.
+e: Tunakutana mara moja kwa wiki. = We meet once a week.
+e: Alinijibu vibaya. = He answered me rudely.
+e: Hatimaye nimeelewa. = At last I've understood.
+z: "Vizuri" describes an action: "unapika vizuri", you cook well. For a thing, use nzuri and its family: "chakula kizuri", good food.
+c: Brian tells you how his driving test went.
+- Brian: Hatimaye nimefaulu mtihani! = I've finally passed the test!
+- me: Hongera! Umejaribu mara ngapi? = Congratulations! How many times have you tried?
+- Brian: Mara tatu. Kwa bahati mbaya, niliendesha haraka sana mara ya kwanza. = Three times. Unfortunately, I drove too fast the first time.
+- me: Na mara ya pili? = And the second time?
+- Brian: Mbwa alitokea ghafla, nikaogopa. = A dog appeared suddenly, and I got scared.
+- me: Pole! Na leo? = Sorry! And today?
+- Brian: Leo niliendesha taratibu na kwa makini. = Today I drove gently and carefully.
+- me: Vizuri sana. Sasa utanipeleka kazini? = Very good. Now will you take me to work?
+- Brian: Kwa furaha! = With pleasure!
+? How many times did Brian take the test? | Three times | Twice | Once
+? What went wrong the first time? | He drove too fast | A dog appeared | He came late
+? How did he drive today? | Gently and carefully | Fast but well | Badly
+y: Wewe huongea haraka au polepole? = Do you speak fast or slowly? > Kwa lugha yangu mimi huongea haraka, lakini Kiswahili ninaongea polepole. = In my language I speak fast, but in Swahili I speak slowly.
+y: Unafanya mazoezi mara ngapi kwa wiki? = How many times a week do you exercise? > Mara mbili au tatu. = Two or three times.
+
+#77|The one with the hat
+g: Describe people by what they have and what they're like.
+w: people2
+k: Mwenye nguvu mpishe = Let the strong one pass
+p: Unamjua mtu mwenye kofia nyekundu? = Do you know the person with the red hat? | mwenye: who has
+p: Yule mwanamke mwenye watoto wawili. = That woman with two children.
+p: Ninatafuta nyumba yenye bustani. = I'm looking for a house with a garden. | yenye goes with nyumba.
+p: Ni mtu mwenye busara. = He or she is a wise person. | busara: wisdom
+p: Yeye ni mcheshi sana. = He or she is very funny.
+p: Ni mkimya, lakini si mbaya. = He's quiet, but not a bad person. | Or she.
+p: Amebadilika sana siku hizi. = He's changed a lot lately. | Or she.
+p: Tunaelewana vizuri. = We get on well. | Literally we understand each other well.
+p: Usimhukumu haraka. = Don't judge him too quickly. | Or her.
+p: Ana roho nzuri. = He has a good heart. | Or she. roho: spirit
+h: -enye: with, having
+b: <b>-enye</b> means having. It takes the first letters of whoever or whatever has the thing.<br><br><i>mtu <b>mw</b>enye gari</i>, a person with a car<br><i>watu <b>w</b>enye gari</i>, people with a car<br><i>nyumba <b>y</b>enye bustani</i>, a house with a garden<br><i>chumba <b>ch</b>enye dirisha</i>, a room with a window<br><i>duka <b>l</b>enye bei nafuu</i>, a shop with fair prices<br><i>vyumba <b>vy</b>enye madirisha</i>, rooms with windows<br><br>Swahili often makes a description out of it: <i>mwenye busara</i> (having wisdom), wise. <i>mwenye njaa</i> (having hunger), hungry. <i>mwenye duka</i>, the shop owner.<br><br>In fast speech you'll also hear <i>mtu ako na gari</i>. Understand it, and say mwenye.
+d: Watu wenye njaa. = People who are hungry. (njaa)
+d: Chumba chenye choo. = A room with a toilet.
+d: Mwanamume mwenye miwani. = The man with glasses. | Yule mwanamume mwenye miwani.
+d: Nyumba yenye vyumba viwili. = A house with two rooms.
+d: Mtoto mwenye furaha. = A happy child.
+s: You're at a party, and Achieng is telling you who everyone is.
+- me: Yule mwenye shati la kijani ni nani? = Who's that one with the green shirt?
+- Achieng: Ni Otieno. Ni mcheshi sana. = That's Otieno. He's very funny.
+- me: Na yule mwanamke mwenye miwani? = And that woman with glasses?
+- Achieng: Ni dada yake. Ni mkimya, lakini ana roho nzuri. = She's his sister. She's quiet, but she has a good heart.
+- me: Wanaelewana vizuri? = Do they get on well?
+- Achieng: Sana. Twende nikujulishe. = Very. Come, let me introduce you.
+- me: Sawa. Jina lake ni nani? = OK. What's her name?
+- Achieng: Akinyi. Muulize kuhusu kazi yake. = Akinyi. Ask her about her work.
+m: Achieng, who will pick someone out at a party from your description :: Ask who three people are, describing each by what they have or wear. Then ask what each one is like.
+i: "The one with the glasses" is how people point someone out everywhere. In Swahili it's a single word, mwenye, and it also gives you wise, hungry, happy and brave. Add a few words for character and you can talk about anyone, kindly.
+e: Ninataka chumba chenye dirisha kubwa. = I want a room with a big window.
+e: Mwenye duka hayupo leo. = The shop owner isn't here today.
+e: Yeye ni jasiri kuliko mimi. = He's braver than me.
+e: Watu wenye subira hufanikiwa. = Patient people succeed.
+e: Rafiki yangu ni mchapakazi. = My friend is a hard worker.
+z: Talking about someone who isn't there can sound like gossip. Kenyans soften it with something good first: "Ni mzuri, lakini...".
+c: Mercy and you talk about her new boss.
+- me: Bosi wako mpya yukoje? = What's your new boss like?
+- Mercy: Ni mchapakazi, lakini ana kiburi kidogo. = She's a hard worker, but a bit proud.
+- me: Kwa nini unasema hivyo? = Why do you say that?
+- Mercy: Hasalimii watu asubuhi. = She doesn't greet people in the morning.
+- me: Labda ni mkimya tu. = Maybe she's just quiet.
+- Mercy: Labda. Usimhukumu haraka, mama yangu husema. = Maybe. Don't judge her quickly, my mother says.
+- me: Mama yako ni mwenye busara. = Your mother is wise.
+- Mercy: Ni kweli. Kesho nitamletea chai. = That's true. Tomorrow I'll bring her tea.
+- me: Wazo zuri! = Good idea!
+? What bothers Mercy about her boss? | She doesn't greet people | She comes late | She talks too much
+? What is good about the boss? | She works hard | She is funny | She is generous
+? What will Mercy do tomorrow? | Bring her tea | Talk to her mother | Look for another job
+y: Rafiki yako mkubwa ni mtu wa aina gani? = What kind of person is your best friend? > Ni mcheshi na mwenye subira. = He or she is funny and patient.
+y: Unataka nyumba ya aina gani? = What kind of house do you want? > Nataka nyumba yenye vyumba viwili na maji ya kutosha. = I want a house with two rooms and enough water.
+
+#78|I thought so, but
+g: Say what you thought, what you've realised and why you changed your mind.
+w: think
+k: Asiyeuliza hanalo ajifunzalo = Whoever doesn't ask has nothing to learn
+p: Nilidhani wewe ni Mkenya! = I thought you were Kenyan! | The second half stays in the present.
+p: Nimegundua kosa langu. = I've found my mistake.
+p: Sikutarajia hivyo. = I didn't expect that.
+p: Nimebadilisha mawazo yangu. = I've changed my mind. | mawazo: thoughts
+p: Inategemea hali. = It depends on the situation.
+p: Napendelea chai kuliko kahawa. = I prefer tea to coffee.
+p: Unapendekeza nini? = What do you recommend?
+p: Nakiri, nilikosea. = I admit it, I was wrong.
+p: Hebu nifikirie kwanza. = Let me think first.
+p: Nina shaka kidogo. = I have some doubts. | shaka: doubt
+h: I thought that it is
+b: After a thinking verb, Swahili keeps the time the thought had. English moves it back.<br><br><i>Nilidhani <b>uko</b> nyumbani.</i> I thought you <b>were</b> at home.<br><i>Nilidhani <b>utakuja</b>.</i> I thought you <b>would</b> come.<br><i>Nilijua <b>ni</b> wewe.</i> I knew it <b>was</b> you.<br><br><b>Three shades of thinking:</b><br><i>nafikiri</i>, I think, I've thought about it<br><i>nadhani</i>, I suppose, I'm not sure<br><i>naamini</i>, I believe, I'm convinced<br><br>You can add <i>kwamba</i> or <i>kuwa</i>, that, after any of them. In talk, most people leave it out.
+d: Nilidhani utakuja jana. = I thought you would come yesterday.
+d: Sikujua uko hapa. = I didn't know you were here.
+d: Naamini utafaulu. = I believe you'll succeed. | Naamini utafanikiwa.
+d: Napendelea kutembea. = I prefer walking.
+d: Tumegundua njia fupi. = We've discovered a short way.
+s: Kevin is surprised to see you at the market.
+- Kevin: Nilidhani umeenda Mombasa! = I thought you'd gone to Mombasa!
+- me: Nilibadilisha mawazo. = I changed my mind.
+- Kevin: Kwa nini? = Why?
+- me: Niligundua tiketi ni ghali sana. = I found out the ticket is very expensive.
+- Kevin: Kweli. Ningependekeza basi. = True. I'd recommend the bus.
+- me: Basi linachukua muda gani? = How long does the bus take?
+- Kevin: Kama saa nane. Inategemea msongamano. = About eight hours. It depends on the traffic.
+- me: Hebu nifikirie kwanza. = Let me think about it first.
+m: Kevin, a friend who gives advice on everything :: Tell him about a plan you changed, say what you thought at first and what you found out, and ask what he recommends.
+i: Real conversations are full of second thoughts: I thought, I didn't expect, it depends, I've changed my mind. These lines buy you time and make you sound like yourself. There's good news in the grammar too, because Swahili does less than English here.
+e: Nilidhani ni rahisi, kumbe ni ngumu! = I thought it was easy, but it turns out it's hard!
+e: Tujadili jambo hili kesho. = Let's discuss this matter tomorrow.
+e: Sikutambua sauti yako. = I didn't recognise your voice.
+e: Ninathamini ushauri wako. = I value your advice.
+e: Nilikuwa nikitarajia mvua. = I was expecting rain.
+z: "Nadhani" can sound unsure. If you know something, drop it: say "duka limefungwa", not "nadhani duka limefungwa".
+c: You and Achieng are choosing a film to watch.
+- Achieng: Unapendelea filamu ya aina gani? = What kind of film do you prefer?
+- me: Inategemea. Leo nataka kucheka. = It depends. Today I want to laugh.
+- Achieng: Napendekeza hii. Ni ya Kikenya. = I recommend this one. It's Kenyan.
+- me: Nilidhani hupendi filamu za Kikenya. = I thought you didn't like Kenyan films.
+- Achieng: Nakiri, nilikosea. Siku hizi ni nzuri sana. = I admit it, I was wrong. They're very good these days.
+- me: Ina maandishi ya Kiingereza? = Does it have English subtitles?
+- Achieng: Hapana. Ni Kiswahili tu! = No. Only Swahili!
+- me: Nina shaka kidogo, lakini tujaribu. = I have some doubts, but let's try.
+- Achieng: Utaelewa zaidi ya unavyodhani. = You'll understand more than you think.
+? What do you want from a film today? | To laugh | To learn history | To be scared
+? What did Achieng change her mind about? | Kenyan films | Going out | English subtitles
+? What language is the film in? | Only Swahili | English and Swahili | Only English
+y: Ulidhani nini kuhusu Kiswahili kabla ya kuanza? = What did you think about Swahili before you started? > Nilidhani ni kigumu sana, lakini nimegundua kina mpangilio mzuri. = I thought it was very hard, but I've discovered it's well organised.
+y: Unapendelea mji au kijiji? Kwa nini? = Do you prefer the city or a village? Why? > Napendelea mji, kwa sababu kuna mambo mengi ya kufanya. = I prefer the city, because there are many things to do.
+
+#79|Not this, but that
+g: Give two sides: both, neither, not only, either.
+w: dishes
+k: Mshika mbili moja humponyoka = Hold two things and one slips away
+p: Sili nyama wala samaki. = I eat neither meat nor fish. | wala: nor
+p: Napenda pilau na biriani pia. = I like pilau, and biriani too.
+p: Si ghali, bali ni tamu! = It's not expensive, it's delicious! | bali: but rather, only after a not
+p: Si chakula tu, bali pia watu. = Not only the food, but also the people.
+p: Ama leo ama kesho. = Either today or tomorrow. | You'll also hear au... au...
+p: Zote mbili ni nzuri. = Both are good. | zote mbili goes with n- words, like plates or drinks.
+p: Sitaki yoyote kati ya hizi. = I don't want any of these.
+p: Badala ya wali, nipe ugali. = Instead of rice, give me ugali.
+p: Kwa upande mmoja ni karibu, kwa upande mwingine ni ghali. = On one hand it's near, on the other it's expensive.
+p: Nimeshiba, siwezi kula zaidi. = I'm full, I can't eat any more.
+h: wala, bali, ama
+b: <b>wala</b>, nor. The first verb is negative, and wala carries the no onward: <i>Sinywi chai <b>wala</b> kahawa</i>, I drink neither tea nor coffee.<br><br><b>bali</b>, but rather. It corrects a not: <i>Si daktari, <b>bali</b> ni muuguzi</i>, she's not a doctor but a nurse. For an ordinary but, use <i>lakini</i>.<br><br><b>si... tu, bali pia</b>, not only, but also: <i>Si mrefu <b>tu</b>, <b>bali pia</b> ana nguvu</i>, he's not only tall, he's strong too.<br><br><b>ama... ama</b>, either, or: <i><b>Ama</b> uje <b>ama</b> unipigie simu</i>, either come or phone me.<br><br><b>Both</b> is all two, and all copies the noun: <i>watu <b>wote wawili</b></i>, <i>vitabu <b>vyote viwili</b></i>, <i>nyumba <b>zote mbili</b></i>.
+d: Sina pesa wala simu. = I have neither money nor a phone.
+d: Si mwalimu, bali ni mwanafunzi. = He's not a teacher but a student.
+d: Watoto wote wawili wamelala. = Both children are asleep.
+d: Ama ugali ama wali. = Either ugali or rice. | Au ugali au wali.
+d: Badala ya soda, nipe maji. = Instead of soda, give me water.
+s: You're having dinner at Mama Njeri's house, and there's a lot of food.
+- Mama Njeri: Unataka pilau au ugali? = Do you want pilau or ugali?
+- me: Vyote viwili vinaonekana vitamu! = They both look delicious!
+- Mama Njeri: Basi, chukua vyote viwili. = Then take both.
+- me: Asante. Lakini sili nyama wala samaki. = Thank you. But I eat neither meat nor fish.
+- Mama Njeri: Hakuna shida. Kuna maharagwe na sukuma wiki. = No problem. There are beans and sukuma wiki.
+- me: Si chakula tu, bali pia ukarimu wako! = It's not only the food, but your kindness too!
+- Mama Njeri: Haha! Kula, mtoto wangu. = Haha! Eat, my child.
+m: Mama Njeri, who keeps offering you more food :: Say what you like, what you don't eat, ask for one thing instead of another, and politely refuse a third plate.
+i: Life is rarely just yes or no. Today you get the small hinges that hold two ideas together: neither, both, not only, instead. You'll practise them where you'll need them first, at a table with more food than you can finish.
+e: Hainyeshi wala hakuna jua. = It's not raining, and there's no sun either.
+e: Si mbali, bali ni karibu sana. = It isn't far, it's very near.
+e: Nilikula samosa mbili badala ya chakula cha mchana. = I ate two samosas instead of lunch.
+e: Wote wawili ni marafiki zangu. = They're both my friends.
+e: Ama tukae hapa ama twende nyumbani. = Either we stay here or we go home.
+z: Refusing food once can sound like politeness, so you'll be offered more. "Nimeshiba, asante sana" with a smile, said twice, works.
+c: Mwangi and you can't agree on where to eat.
+- Mwangi: Twende kwa Mama Zawadi au mjini? = Shall we go to Mama Zawadi's or to town?
+- me: Kwa upande mmoja, mjini kuna hoteli nyingi. = On one hand, in town there are lots of places to eat.
+- Mwangi: Na kwa upande mwingine? = And on the other?
+- me: Ni ghali, na kuna msongamano. = It's expensive, and there's traffic.
+- Mwangi: Basi, kwa Mama Zawadi. Pilau yake ni bora. = Mama Zawadi's, then. Her pilau is the best.
+- me: Si pilau tu, bali pia supu yake. = Not only the pilau, but her soup too.
+- Mwangi: Kweli. Utakunywa soda? = True. Will you have a soda?
+- me: Hapana. Sinywi soda wala juisi. Nipe maji tu. = No. I drink neither soda nor juice. Just give me water.
+- Mwangi: Maji? Haya, mimi nitakunywa zote mbili! = Water? Fine, I'll have both!
+? Why not go to town? | It's expensive and there's traffic | The food is bad | It's closed
+? What is good at Mama Zawadi's? | The pilau and the soup | The soda | The low prices
+? What will you drink? | Water | Soda | Juice
+y: Unapenda chai au kahawa? = Do you like tea or coffee? > Napenda zote mbili, lakini asubuhi ninakunywa kahawa. = I like both, but in the morning I drink coffee.
+y: Kuna chakula ambacho huli? = Is there any food you don't eat? > Sili nyama wala samaki. = I eat neither meat nor fish.
+
+#80|On my own
+g: Say you did it yourself, and talk about jobs people do.
+w: jobs2
+k: Jifya moja haliinjiki chungu = One hearthstone can't hold up a pot
+p: Nilifanya mwenyewe. = I did it myself. | mwenyewe: oneself
+p: Ninaishi peke yangu. = I live alone. | peke yangu: on my own
+p: Umekuja peke yako? = Did you come alone?
+p: Sikuweza kufanya peke yangu. = I couldn't do it alone.
+p: Tulijenga wenyewe. = We built it ourselves.
+p: Unajua fundi mzuri wa mbao? = Do you know a good carpenter? | mbao: wood, timber
+p: Anajulikana kwa kazi yake nzuri. = He's known for his good work. | Or she.
+p: Kazi hiyo inahitaji uzoefu. = That job needs experience.
+p: Nilijifundisha kupika. = I taught myself to cook. | -ji-: myself
+p: Tukifanya pamoja, tutamaliza haraka. = If we do it together, we'll finish quickly.
+h: mwenyewe and peke yangu
+b: Two ideas that English mixes up.<br><br><b>-enyewe, myself:</b> nobody else did it.<br><i>mimi <b>mw</b>enyewe</i>, I myself<br><i>sisi <b>w</b>enyewe</i>, we ourselves<br><i>nyumba <b>y</b>enyewe</i>, the house itself<br><br><b>peke y-, alone:</b> nobody else was there. It takes my, your, his.<br><i>peke y<b>angu</b></i>, on my own<br><i>peke y<b>ako</b></i>, on your own<br><i>peke y<b>ake</b></i>, on his or her own<br><i>peke y<b>etu</b></i>, on our own<br><i>peke y<b>ao</b></i>, on their own<br><br>So <i>Ninakaa peke yangu</i> is I live alone, and <i>Nilipika mwenyewe</i> is I cooked it myself.
+d: Alienda peke yake. = She went alone.
+d: Nitalipa mwenyewe. = I'll pay myself. | Nitalipa mimi mwenyewe.
+d: Walifika peke yao. = They arrived on their own.
+d: Watoto walipika wenyewe. = The children cooked by themselves.
+d: Hukai peke yako? = Don't you live alone?
+s: Baba Musa sees the shelf you've put up.
+- Baba Musa: Nani alitengeneza rafu hii? = Who made this shelf?
+- me: Nilitengeneza mwenyewe! = I made it myself!
+- Baba Musa: Peke yako? = On your own?
+- me: Ndiyo. Lakini imeinama kidogo. = Yes. But it leans a little.
+- Baba Musa: Haha! Kidogo? Ninamjua seremala mzuri. = Haha! A little? I know a good carpenter.
+- me: Anafanya kazi wapi? = Where does he work?
+- Baba Musa: Karibu na kanisa. Anajulikana sana. = Near the church. He's very well known.
+- me: Sawa. Nipe nambari yake, tafadhali. = OK. Give me his number, please.
+m: Baba Musa, a neighbour who knows every tradesperson in the area :: Tell him about something you made or fixed yourself, say what went wrong, and ask him for a good tradesperson.
+i: People will ask whether you live alone, came alone and did that all by yourself. These two little words answer all of it. You'll also meet the people you'll look for in your first months: the carpenter, the pharmacist, the tailor.
+e: Mkurugenzi mwenyewe alinipigia simu. = The director himself phoned me.
+e: Usibebe mzigo huo peke yako. = Don't carry that load on your own.
+e: Mfamasia alinieleza vizuri. = The pharmacist explained it to me well.
+e: Napenda kukaa peke yangu wakati mwingine. = I sometimes like to be alone.
+e: Mji wenyewe ni mdogo. = The town itself is small.
+z: "Unakaa peke yako?" from a stranger is usually small talk. You don't have to tell the truth: "Hapana, ninakaa na rafiki" is a fine and safe answer.
+c: Akinyi asks how you manage on your own in Nairobi.
+- Akinyi: Unaishi peke yako hapa? = Do you live alone here?
+- me: Ndiyo, tangu nilipofika. = Yes, since I arrived.
+- Akinyi: Hujisikii mpweke? = Don't you feel lonely?
+- me: Wakati mwingine, lakini nina majirani wazuri. = Sometimes, but I have good neighbours.
+- Akinyi: Unajipikia mwenyewe? = Do you cook for yourself?
+- me: Ndiyo. Nilijifundisha kupika chapati! = Yes. I taught myself to make chapati!
+- Akinyi: Kweli? Ni za mviringo? = Really? Are they round?
+- me: Hapana! Zinafanana na ramani ya Kenya! = No! They look like the map of Kenya!
+- Akinyi: Haha! Njoo Jumamosi, tutapika pamoja. = Haha! Come on Saturday, we'll cook together.
+? How do you feel about living alone? | Sometimes lonely, but the neighbours are good | Always happy | Always sad
+? How did you learn to make chapati? | You taught yourself | Akinyi showed you | At a hotel
+? What are your chapati like? | The shape of a map | Perfectly round | Burnt
+y: Unaishi peke yako au na watu wengine? = Do you live alone or with other people? > Kwa sasa ninaishi peke yangu. = For now I live alone.
+y: Ni kitu gani ulijifundisha mwenyewe? = What have you taught yourself? > Nilijifundisha kupiga gitaa. = I taught myself to play the guitar.
+
+#81|Bigger, further, twice as much
+g: Compare sizes, distances and amounts with real numbers.
+w: measure
+k: Damu ni nzito kuliko maji = Blood is thicker than water
+p: Kituo kiko umbali gani? = How far away is the station?
+p: Ni kama kilomita mbili. = It's about two kilometres. | kama: like, about
+p: Una urefu gani? = How tall are you? | Literally what height do you have.
+p: Hii ni kubwa mara mbili kuliko ile. = This one is twice as big as that one.
+p: Zinafanana kabisa. = They're exactly alike.
+p: Ni sawa na nyumbani. = It's the same as at home.
+p: Inazidi kuwa ghali. = It's getting more and more expensive. | kuzidi: to go beyond
+p: Kadri unavyoongea, ndivyo unavyojifunza. = The more you talk, the more you learn.
+p: Si kubwa kama nilivyodhani. = It's not as big as I thought.
+p: Nusu yake inatosha. = Half of it is enough.
+h: As much, twice as much, more and more
+b: You know <i>kuliko</i>, than. Here's the rest of the family.<br><br><b>As... as</b> is <i>kama</i>: <i>Yeye ni mrefu <b>kama</b> wewe</i>, he's as tall as you.<br><b>The same as</b> is <i>sawa na</i>: <i>Bei ni <b>sawa na</b> ya jana</i>, the price is the same as yesterday's.<br><b>Twice as</b> is <i>mara mbili</i>: <i>ghali <b>mara mbili</b></i>, twice as expensive.<br><b>More and more</b> is <i>-zidi ku-</i>: <i>Mvua ina<b>zidi ku</b>nyesha</i>, it's raining harder and harder.<br><b>The more, the more</b> is <i>kadri... ndivyo</i>: <i><b>Kadri</b> una<b>vyo</b>soma, <b>ndivyo</b> una<b>vyo</b>elewa</i>, the more you read, the more you understand.<br><br>Measuring words start with u-: <i>urefu</i> height or length, <i>upana</i> width, <i>uzito</i> weight, <i>umbali</i> distance.
+d: Wewe ni mrefu kama kaka yangu. = You're as tall as my brother.
+d: Bei imeongezeka mara mbili. = The price has doubled.
+d: Joto linazidi kuongezeka. = The heat keeps increasing.
+d: Umbali ni kilomita tano. = The distance is five kilometres.
+d: Ni sawa na ile ya kwanza. = It's the same as the first one.
+s: You're buying a table and need to know if it will fit.
+- me: Meza hii ina urefu gani? = How long is this table?
+- Seller: Mita moja na nusu. = One and a half metres.
+- me: Na upana? = And the width?
+- Seller: Sentimita themanini. = Eighty centimetres.
+- me: Ni kubwa kuliko chumba changu! = It's bigger than my room!
+- Seller: Haha! Ile ni ndogo, na bei ni nusu ya hii. = Haha! That one is small, and it's half the price of this one.
+- me: Vizuri! Uzito wake ni kilo ngapi? = Great! How many kilos does it weigh?
+- Seller: Kumi tu. Unaweza kubeba mwenyewe. = Only ten. You can carry it yourself.
+m: a furniture seller with tables and beds in every size :: Ask for the length, width and weight of something, compare two pieces, and choose the one that fits your small room.
+i: You can already say more than. Now add as tall as, twice as big, more and more, and the lovely "the more you talk, the more you learn". Bring some numbers with you: height, distance and weight come up as soon as you furnish a room or ask the way.
+e: Nairobi ni kubwa mara tano kuliko mji wangu. = Nairobi is five times bigger than my town.
+e: Mzigo huu una uzito wa kilo ishirini. = This load weighs twenty kilos.
+e: Kiswahili chako kinazidi kuwa kizuri. = Your Swahili is getting better and better.
+e: Kadri tunavyosubiri, ndivyo bei inavyopanda. = The longer we wait, the more the price goes up.
+e: Barabara hii ni pana kuliko ile. = This road is wider than that one.
+z: Distances from strangers are guesses. "Ni hapo tu", it's just there, can mean two minutes or half an hour. Ask "Ni dakika ngapi kwa miguu?", how many minutes on foot?
+c: Otieno compares Kisumu and Nairobi with you.
+- Otieno: Kisumu ni nzuri kuliko Nairobi! = Kisumu is nicer than Nairobi!
+- me: Kwa nini unasema hivyo? = Why do you say that?
+- Otieno: Kuna ziwa, na maisha ni nafuu. = There's a lake, and life is cheaper.
+- me: Kodi ni ngapi huko? = How much is rent there?
+- Otieno: Karibu nusu ya Nairobi. = Almost half of Nairobi's.
+- me: Nusu! Na kuna joto? = Half! And is it hot?
+- Otieno: Ndiyo, kuna joto zaidi kuliko hapa. Lakini kuna upepo wa ziwa. = Yes, hotter than here. But there's a breeze from the lake.
+- me: Ni umbali gani kwa basi? = How far is it by bus?
+- Otieno: Kama saa saba. Twende pamoja mwezi ujao! = About seven hours. Let's go together next month!
+? How does rent in Kisumu compare? | About half of Nairobi's | About the same | Twice as much
+? What cools Kisumu down? | The breeze from the lake | The rain | The mountains
+? How long is the bus ride? | About seven hours | About two hours | A whole day
+y: Mji wako ni mkubwa kama Nairobi? = Is your town as big as Nairobi? > Hapana, ni mdogo sana kuliko Nairobi. = No, it's much smaller than Nairobi.
+y: Ni umbali gani kutoka nyumbani kwako mpaka dukani? = How far is it from your home to the shop? > Ni kama dakika tano kwa miguu. = It's about five minutes on foot.
+
+#82|At the salon and the barber
+g: Get your hair cut, say how you want it, and chat while you wait.
+w: care
+k: Uzuri wa mkakasi, ndani kipande cha mti = A pretty box, but inside just a piece of wood
+p: Nataka kunyoa nywele. = I want to get my hair cut short. | kunyoa: to shave or cut short, as at a barber's
+p: Punguza kidogo tu. = Take off just a little.
+p: Usikate sana, tafadhali. = Don't cut too much, please.
+p: Fupi pembeni, ndefu juu. = Short at the sides, long on top. | nywele is an n- word: fupi, ndefu
+p: Nataka kusukwa nywele. = I want to have my hair braided. | kusuka: to braid. -wa: it's done to you
+p: Nimesubiri kwa muda mrefu. = I've been waiting a long time.
+p: Kuna foleni? = Is there a queue?
+p: Maji ni moto sana! = The water is too hot!
+p: Nimependeza! = I look good! | Said with a smile in the mirror.
+p: Unapendeza sana leo. = You look very nice today.
+h: Having it done to you
+b: In a salon you don't do things, they're done to you. That's the <b>-wa</b> ending you've met.<br><br><i>kusuka</i>, to braid. <i>kusuk<b>wa</b></i>, to be braided<br><i>kunyoa</i>, to shave. <i>kunyol<b>ewa</b></i>, to be shaved<br><i>kuosha</i>, to wash. <i>kuosh<b>wa</b></i>, to be washed<br><br>To say whose hair, put the person in the verb: <i><b>ni</b>oshe nywele</i>, wash my hair. <i><b>ni</b>punguzie kidogo</i>, take a little off for me.<br><br><b>Too much</b> is just <i>sana</i> with a face, or <i>mno</i>: <i>fupi <b>mno</b></i>, too short.
+d: Nioshe nywele, tafadhali. = Wash my hair, please. | Naomba unioshe nywele.
+d: Usikate hapa mbele. = Don't cut here at the front. | Usikate hapo mbele.
+d: Nataka kunyoa ndevu. = I want to shave my beard. | Nataka kunyolewa ndevu.
+d: Zimekuwa fupi mno. = They've become too short. (nywele)
+d: Nitakuja tena baada ya mwezi mmoja. = I'll come again after a month.
+s: You walk into a barber's shop on your street.
+- Baraka: Karibu, keti hapa. = Welcome, sit here.
+- me: Asante. Nataka kunyoa nywele. = Thank you. I want a haircut.
+- Baraka: Unataka mtindo gani? = What style do you want?
+- me: Fupi pembeni, ndefu juu. = Short at the sides, long on top.
+- Baraka: Sawa. Na ndevu? = OK. And the beard?
+- me: Punguza kidogo tu. = Just take a little off.
+- Baraka: Tazama kwenye kioo. Unaonaje? = Look in the mirror. What do you think?
+- me: Nimependeza! Ni pesa ngapi? = I look good! How much is it?
+m: Baraka, a chatty barber who also asks about your life :: Explain the style you want, stop him before he cuts too much, answer two personal questions, and ask the price.
+i: A barber's or salon chair is one of the best Swahili lessons in Kenya. You have to explain exactly what you want, and then you have an hour with someone who loves to talk. Learn the ten lines, then ask questions back.
+e: Naomba kitana na kioo. = May I have a comb and a mirror?
+e: Alisukwa nywele jana. = She had her hair braided yesterday.
+e: Paka mafuta kidogo. = Put a little oil on.
+e: Nimenyoa ndevu zangu. = I've shaved my beard.
+e: Usiumize masikio yangu! = Don't hurt my ears!
+z: Agree on the price and the style before the first cut. "Kabla hatujaanza, ni pesa ngapi?" means "Before we start, how much is it?"
+c: Fatuma is having her hair braided, and you're waiting your turn.
+- Fatuma: Umekuja kusukwa pia? = Have you come to be braided too?
+- me: Hapana, nataka kuoshwa nywele tu. = No, I just want my hair washed.
+- Fatuma: Utasubiri kidogo. Mimi nimekaa hapa kwa saa tatu! = You'll wait a while. I've been sitting here for three hours!
+- me: Saa tatu! Si inauma? = Three hours! Doesn't it hurt?
+- Fatuma: Inauma kidogo, lakini nina harusi kesho. = It hurts a little, but I have a wedding tomorrow.
+- me: Harusi yako? = Your wedding?
+- Fatuma: Hapana! Ya dada yangu. Unaonaje? = No! My sister's. What do you think?
+- me: Unapendeza sana! = You look very nice!
+- Fatuma: Asante! Wewe pia utapendeza. = Thank you! You'll look nice too.
+? How long has Fatuma been sitting? | Three hours | One hour | Half an hour
+? What do you want done? | Your hair washed | Your hair braided | A shave
+? Why is Fatuma having it done? | Her sister's wedding | Her own wedding | A job interview
+y: Unapenda nywele fupi au ndefu? = Do you like short or long hair? > Napenda nywele fupi, kwa sababu ni rahisi kutunza. = I like short hair, because it's easy to look after.
+y: Unaenda kwa kinyozi au saluni mara ngapi? = How often do you go to the barber or the salon? > Mara moja kwa mwezi. = Once a month.
+
+#83|What I hope to do
+g: Talk about goals, hopes and what stands in the way.
+w: goals
+k: Kuvunjika kwa koleo si mwisho wa uhunzi = Broken tongs are not the end of the smith's work
+p: Lengo langu ni kuongea Kiswahili vizuri. = My goal is to speak Swahili well.
+p: Natumaini tutaonana tena. = I hope we'll meet again. | kutumaini: to hope. You'll also hear natumai.
+p: Nina mpango wa kuanzisha biashara. = I plan to start a business. | Literally I have a plan of.
+p: Changamoto kubwa ni pesa. = The big challenge is money.
+p: Nitajitahidi. = I'll do my best.
+p: Usikate tamaa. = Don't give up.
+p: Umefanikiwa! = You did it! | Literally you have succeeded.
+p: Ndoto yangu ni kusafiri dunia nzima. = My dream is to travel the whole world.
+p: Hatua kwa hatua. = Step by step.
+p: Nitafanya kila niwezalo. = I'll do everything I can.
+h: ku- as a thing
+b: The ku- word is a verb and a noun at once, like English -ing or to.<br><br><i>Lengo langu ni <b>ku</b>jifunza.</i> My goal is to learn.<br><i><b>Ku</b>jifunza ni safari.</i> Learning is a journey.<br><i>mpango wa <b>ku</b>jenga</i>, a plan to build<br><i>bila <b>ku</b>simama</i>, without stopping<br><i>kabla ya <b>ku</b>lala</i>, before sleeping<br><br><b>Not to</b> is <i>kuto</i>: <i>ku<b>to</b>kata tamaa</i>, not giving up. <i>Nimeamua ku<b>to</b>enda</i>, I've decided not to go.<br><br><b>Hoping</b> takes a plain future: <i>Natumaini <b>utafaulu</b></i>, I hope you'll succeed.
+d: Nimeamua kutoenda. = I've decided not to go. | Nimeamua kutokwenda.
+d: Natumaini utapona haraka. = I hope you'll get well soon. | Natumai utapona haraka.
+d: Kusoma ni muhimu. = Reading is important.
+d: Tuna mpango wa kuhamia Kisumu. = We plan to move to Kisumu.
+d: Aliondoka bila kusema kwaheri. = He left without saying goodbye.
+s: Mama Wairimu asks why you've come to Kenya and what you want to do.
+- Mama Wairimu: Una mipango gani hapa Kenya? = What are your plans here in Kenya?
+- me: Lengo langu la kwanza ni kujifunza Kiswahili. = My first goal is to learn Swahili.
+- Mama Wairimu: Vizuri! Na baadaye? = Good! And after that?
+- me: Natumaini kupata kazi nzuri. = I hope to get a good job.
+- Mama Wairimu: Changamoto ni nini? = What's the challenge?
+- me: Kuelewa watu wanapoongea haraka! = Understanding people when they talk fast!
+- Mama Wairimu: Haha! Hatua kwa hatua. Usikate tamaa. = Haha! Step by step. Don't give up.
+- me: Asante. Nitajitahidi. = Thank you. I'll do my best.
+m: Mama Wairimu, an older neighbour who gives warm advice :: Tell her two goals and one challenge, ask what her dream was when she was young, and thank her for her advice.
+i: What do you want? It's the best question a new friend can ask, and today you can answer it properly. The grammar is light: the ku- form you've known since week one also works as a noun, so my goal is to learn needs nothing new.
+e: Kushindwa si mwisho. = Failing isn't the end.
+e: Tuliahirisha mkutano. = We postponed the meeting.
+e: Mafanikio huja polepole. = Success comes slowly.
+e: Nimetimiza ndoto yangu. = I've fulfilled my dream.
+e: Kila siku ninajifunza bila kuchoka. = Every day I learn without getting tired.
+z: "Mungu akipenda" isn't a polite no. But if someone says "tutaona", we'll see, the plan is probably not going to happen.
+c: Juma tells you about a dream he almost gave up.
+- Juma: Hatimaye nimefungua duka langu! = I've finally opened my shop!
+- me: Hongera! Ilikuwa ndoto yako? = Congratulations! Was it your dream?
+- Juma: Ndiyo, kwa miaka kumi. = Yes, for ten years.
+- me: Ni changamoto gani zilikuwa kubwa? = Which challenges were big?
+- Juma: Pesa. Benki ilikataa kunipa mkopo mara mbili. = Money. The bank refused to give me a loan twice.
+- me: Pole. Ulikata tamaa? = Sorry. Did you give up?
+- Juma: Karibu! Lakini mke wangu alinitia moyo. = Almost! But my wife encouraged me.
+- me: Una mke mzuri. Mpango wako sasa ni nini? = You have a good wife. What's your plan now?
+- Juma: Kufungua duka la pili, Mungu akipenda. = To open a second shop, God willing.
+? How long did Juma dream of the shop? | Ten years | Two years | One year
+? What was the big problem? | The bank refused a loan | He was ill | He had no customers
+? Who kept him going? | His wife | The bank | You
+y: Lengo lako kubwa mwaka huu ni nini? = What's your biggest goal this year? > Lengo langu ni kuhamia Kenya na kupata marafiki. = My goal is to move to Kenya and make friends.
+y: Changamoto yako kubwa katika Kiswahili ni nini? = What's your biggest challenge in Swahili? > Ni kuelewa watu wanaoongea haraka. = It's understanding people who talk fast.
+
+#84|Checkpoint: a long evening with friends
+g: Hold your own through a whole evening of talk, from childhood to dreams.
+w: talkabout
+k: Padogo pako si pakubwa pa mwenzako = Your own small place beats someone else's big one
+p: Tupige gumzo kidogo. = Let's chat a bit. | kupiga gumzo: to have a chat
+p: Hebu nikuulize swali. = Let me ask you a question.
+p: Swali zuri! = Good question!
+p: Sijawahi kufikiria hivyo. = I've never thought of it that way. | sijawahi: I've never
+p: Hiyo inanikumbusha kitu. = That reminds me of something.
+p: Turudi kwenye mada. = Let's get back to the subject. | mada: topic
+p: Kwa maneno mengine... = In other words...
+p: Sikubaliani nawe kabisa, lakini ninakuelewa. = I don't agree with you at all, but I understand you.
+p: Muda umekwenda haraka! = Time has flown!
+p: Tufanye hivi tena hivi karibuni. = Let's do this again soon.
+h: Keep a long talk alive
+b: Ten minutes is a chat. Two hours needs a few tricks.<br><br><b>Throw it back.</b> <i>Na wewe je?</i> And you? <i>Hebu nikuulize swali.</i> Let me ask you something.<br><b>Link it.</b> <i>Hiyo inanikumbusha kitu.</i> That reminds me of something.<br><b>Say it another way.</b> When a word is missing, use <i>kwa maneno mengine</i>, or describe it: <i>kitu cha kufungulia chupa</i>, a thing for opening bottles.<br><b>Rest.</b> Listening counts. <i>Enhe!</i> go on, <i>kweli?</i> really, and <i>wacha!</i> no way, keep the other person talking.<br><br>Tonight, use one thing from each of the last nine lessons: used to, carefully, the one with, I thought, neither, by myself, the more, have it done and my goal.
+d: Sijawahi kula omena. = I've never eaten omena.
+d: Hiyo inanikumbusha nyumbani. = That reminds me of home.
+d: Hebu nikuulize kitu. = Let me ask you something.
+d: Kwa maneno mengine, hutaki kuja. = In other words, you don't want to come.
+d: Tukutane tena wiki ijayo. = Let's meet again next week.
+s: It's late, the tea is finished, and nobody wants to go home.
+- Njeri: Hebu nikuulize swali. Unapenda nini zaidi hapa Kenya? = Let me ask you a question. What do you like most here in Kenya?
+- me: Swali zuri! Si mandhari tu, bali pia watu. = Good question! Not only the scenery, but also the people.
+- Kevin: Haha! Anasema hivyo kwa sababu tuko hapa! = Haha! He's only saying that because we're here!
+- me: Hapana, ni kweli! Nilidhani nitakuwa mpweke. = No, it's true! I thought I'd be lonely.
+- Njeri: Na sasa? = And now?
+- me: Sasa nina marafiki. Muda umekwenda haraka! = Now I have friends. Time has flown!
+- Kevin: Tufanye hivi tena hivi karibuni. = Let's do this again soon.
+- me: Kwa furaha. Kwangu, Jumamosi! = With pleasure. At my place, Saturday!
+m: Njeri, at the end of a long evening, who wants to know what you really think :: Have a long talk: your childhood, something you thought and changed your mind about, someone you admire, and what you hope for. Ask her as much as she asks you.
+i: This is the last checkpoint, and it's a party. No new grammar tonight, only the skills that carry a long conversation: throwing questions back, linking stories and finding a way round a missing word. If you can do this for an evening, people will stop calling you a learner.
+e: Sijawahi kucheka hivi! = I've never laughed like this!
+e: Enhe! Halafu ikawaje? = Go on! And then what happened?
+e: Sikumbuki neno, lakini ni kitu cha kukatia mkate. = I don't remember the word, but it's a thing for cutting bread.
+e: Turudi kwenye hadithi yako. = Let's go back to your story.
+e: Usiku umekuwa mrefu na mzuri. = It's been a long and lovely night.
+z: Leaving takes a while too. Say "Haya, wacha niende" about ten minutes before you mean it, and expect to be walked to the gate.
+c: Achieng and you walk home after the party.
+- Achieng: Ulikuwa kimya mwanzoni, lakini baadaye hukunyamaza! = You were quiet at first, but later you didn't stop talking!
+- me: Kadri ninavyoongea, ndivyo ninavyojiamini. = The more I talk, the more confident I get.
+- Achieng: Nilipenda hadithi yako ya miti. = I loved your story about the trees.
+- me: Nilikuwa mtoto mtundu! Na wewe je? = I was a naughty child! And you?
+- Achieng: Mimi? Nilikuwa nikisoma tu. Sikucheza wala sikucheka! = Me? I just used to read. I neither played nor laughed!
+- me: Wewe? Siamini hata kidogo! = You? I don't believe it one bit!
+- Achieng: Haha! Unanijua vizuri sasa. Lengo lako lijalo ni nini? = Haha! You know me well now. What's your next goal?
+- me: Kuota ndoto kwa Kiswahili! = To dream in Swahili!
+- Achieng: Hiyo itatokea hivi karibuni. Usiku mwema! = That will happen soon. Good night!
+? What happens the more you talk? | You get more confident | You get tired | You make more mistakes
+? What did Achieng say she did as a child? | Only read | Climbed trees | Sang
+? What is your next goal? | To dream in Swahili | To climb trees | To find a job
+y: Ni nini kilikushangaza zaidi ulipojifunza Kiswahili? = What surprised you most when you learned Swahili? > Nilishangaa kwamba ninaweza kucheka na watu kwa Kiswahili. = I was surprised that I can laugh with people in Swahili.
+y: Ungependa kumwambia nini mtu anayeanza leo? = What would you like to tell someone who's starting today? > Usiogope kukosea. Ongea kila siku, hatua kwa hatua. = Don't be afraid to make mistakes. Talk every day, step by step.
